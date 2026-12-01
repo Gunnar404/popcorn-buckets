@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T12:41:17.779Z",
+  "updatedAt": "2026-12-01T12:41:29.978Z",
   "buckets": [
     {
       "id": "amc-godzilla-minus-zero-exclusive-mystery-tin",
@@ -473,7 +473,7 @@
       ],
       "image": "images/amc-avengers-doomsday-avengers-doomsday-collectible-bucket.jpg",
       "firstSeen": "2026-11-11T21:23:20.282Z",
-      "lastSeen": "2026-11-29T12:41:17.779Z",
+      "lastSeen": "2026-12-01T12:41:29.978Z",
       "design": "doctor doom statue",
       "kids": false
     },
@@ -499,7 +499,7 @@
       ],
       "image": "images/amc-avengers-doomsday-sentinel-head.jpg",
       "firstSeen": "2026-11-11T22:39:11.949Z",
-      "lastSeen": "2026-11-29T12:41:17.779Z",
+      "lastSeen": "2026-12-01T12:41:29.978Z",
       "design": "sentinel head",
       "kids": false
     },
@@ -526,7 +526,7 @@
       ],
       "image": "images/amc-avengers-doomsday-team-icon-collectible.jpg",
       "firstSeen": "2026-11-11T22:39:11.949Z",
-      "lastSeen": "2026-11-29T12:41:17.779Z",
+      "lastSeen": "2026-12-01T12:41:29.978Z",
       "design": "team icon hexagon",
       "kids": false
     },
@@ -554,7 +554,7 @@
       ],
       "image": "images/regal-avengers-doomsday-doom-s-throne-bucket.jpg",
       "firstSeen": "2026-11-11T21:23:20.282Z",
-      "lastSeen": "2026-11-29T12:41:17.779Z",
+      "lastSeen": "2026-12-01T12:41:29.978Z",
       "design": "doom throne",
       "kids": false
     },
@@ -580,7 +580,7 @@
       ],
       "image": "images/regal-avengers-doomsday-doctor-doom-statue.jpg",
       "firstSeen": "2026-11-11T22:39:11.949Z",
-      "lastSeen": "2026-11-29T12:41:17.779Z",
+      "lastSeen": "2026-12-01T12:41:29.978Z",
       "design": "doctor doom statue",
       "kids": false
     },
@@ -603,7 +603,7 @@
       ],
       "image": "images/regal-avengers-doomsday-collectible-combo-and-premium-collectible-combo.jpg",
       "firstSeen": "2026-11-11T22:39:11.949Z",
-      "lastSeen": "2026-11-29T12:41:17.779Z",
+      "lastSeen": "2026-12-01T12:41:29.978Z",
       "design": "avengers collectible combo",
       "kids": false
     },
@@ -629,7 +629,7 @@
       ],
       "image": "images/amc-dune-part-three-sandworm-popcorn-bucket.jpg",
       "firstSeen": "2026-11-11T21:23:20.282Z",
-      "lastSeen": "2026-11-29T12:41:17.779Z",
+      "lastSeen": "2026-12-01T12:41:29.978Z",
       "design": "double sandworm",
       "kids": false
     },
@@ -654,9 +654,79 @@
       ],
       "image": "images/amc-dune-part-three-sandworm-thumper-container.jpg",
       "firstSeen": "2026-11-11T22:39:11.949Z",
-      "lastSeen": "2026-11-29T12:41:17.779Z",
+      "lastSeen": "2026-12-01T12:41:29.978Z",
       "kids": false,
       "design": "sandworm thumper"
+    },
+    {
+      "id": "regal-jumanji-open-world-board-game-popcorn-tin",
+      "movie": "Jumanji: Open World",
+      "name": "Board Game Popcorn Tin",
+      "design": "board game tin",
+      "chain": "Regal",
+      "availableDate": "2026-12-18",
+      "dateNote": "as early as Dec 18 at select theaters, a week before the Dec 25 opening",
+      "movieReleaseDate": "2026-12-25",
+      "price": null,
+      "purchaseNotes": "Comes with large popcorn, animal game pieces and a Regal-exclusive orange game piece; select theaters, while supplies last",
+      "description": "Tin styled like the Jumanji game box (explorer, elephant, rhino and monkey on the lid) that opens into a playable game board with a green Jumanji gem in the center.",
+      "kids": false,
+      "imageUrl": "https://www.fantasylandnews.com/wp-content/uploads/2026/11/Regal-Jumanji-Open-World-Popcorn-Buckets-1600x900.jpg",
+      "sources": [
+        "https://www.fantasylandnews.com/2026/11/30/jumanji-open-world-popcorn-buckets-regal-amc-cinemark/",
+        "https://hauntedattractionnetwork.com/jumanji-popcorn-bucket/",
+        "https://letsscream.com/jumanji-open-world-popcorn-bucket-tin-regal-collectibles/",
+        "https://hauntedattractionnetwork.com/christmas-popcorn-buckets/"
+      ],
+      "image": "images/regal-jumanji-open-world-board-game-popcorn-tin.jpg",
+      "firstSeen": "2026-12-01T12:41:29.978Z",
+      "lastSeen": "2026-12-01T12:41:29.978Z"
+    },
+    {
+      "id": "regal-jumanji-open-world-retro-tv-popcorn-bucket",
+      "movie": "Jumanji: Open World",
+      "name": "Retro TV Popcorn Bucket",
+      "design": "retro tv",
+      "chain": "Regal",
+      "availableDate": "2026-12-18",
+      "dateNote": "as early as Dec 18 at select theaters",
+      "movieReleaseDate": "2026-12-25",
+      "price": null,
+      "purchaseNotes": "Regal exclusive; comes with large popcorn; select theaters, while supplies last",
+      "description": "Black tube TV with the four heroes in 8-bit style on a light-up screen and a Jumanji tape in the VCR slot; popcorn goes in the back.",
+      "kids": false,
+      "imageUrl": "https://www.fantasylandnews.com/wp-content/uploads/2026/11/Jumanji-Board-Game-Popcorn-Tin-Is-Coming-to-Regal-AMC-and-Cinemark-for-Christmas.jpg",
+      "sources": [
+        "https://www.fantasylandnews.com/2026/11/30/jumanji-open-world-popcorn-buckets-regal-amc-cinemark/",
+        "https://hauntedattractionnetwork.com/jumanji-popcorn-bucket/",
+        "https://letsscream.com/jumanji-open-world-popcorn-bucket-tin-regal-collectibles/"
+      ],
+      "image": "images/regal-jumanji-open-world-retro-tv-popcorn-bucket.jpg",
+      "firstSeen": "2026-12-01T12:41:29.978Z",
+      "lastSeen": "2026-12-01T12:41:29.978Z"
+    },
+    {
+      "id": "regal-jumanji-open-world-collectible-combo",
+      "movie": "Jumanji: Open World",
+      "name": "Collectible Combo",
+      "design": "jumanji collectible combo",
+      "chain": "Regal",
+      "availableDate": "2026-12-18",
+      "dateNote": "as early as Dec 18 at select theaters",
+      "movieReleaseDate": "2026-12-25",
+      "price": null,
+      "purchaseNotes": "Filled with popcorn and soda; includes matching cup",
+      "description": "Popcorn tub with 8-bit hero art and \"INSERT COINS\", with a hexagon \"Press Start\" lid.",
+      "kids": false,
+      "imageUrl": "https://www.fantasylandnews.com/wp-content/uploads/2026/11/Jumanji-Board-Game-Popcorn-Tin-Is-Coming-to-Regal-AMC-and-Cinemark-for-Christmas.jpg",
+      "sources": [
+        "https://www.fantasylandnews.com/2026/11/30/jumanji-open-world-popcorn-buckets-regal-amc-cinemark/",
+        "https://hauntedattractionnetwork.com/jumanji-popcorn-bucket/",
+        "https://letsscream.com/jumanji-open-world-popcorn-bucket-tin-regal-collectibles/"
+      ],
+      "image": "images/regal-jumanji-open-world-collectible-combo.jpg",
+      "firstSeen": "2026-12-01T12:41:29.978Z",
+      "lastSeen": "2026-12-01T12:41:29.978Z"
     },
     {
       "id": "regal-werwulf-werwulf-popcorn-bucket-werewolf-paw",
@@ -676,11 +746,35 @@
         "https://hauntedattractionnetwork.com/werwulf-popcorn-bucket/",
         "https://attractionsmagazine.com/werwulf-popcorn-bucket-2026/",
         "https://www.comicbasics.com/werwulf-gets-a-bloody-claw-popcorn-bucket-ahead-of-its-christmas-release/",
-        "https://creepycatalog.com/robert-eggers-werwulf-gets-a-werewolf-paw-popcorn-bucket-before-its-christmas-day-release/"
+        "https://creepycatalog.com/robert-eggers-werwulf-gets-a-werewolf-paw-popcorn-bucket-before-its-christmas-day-release/",
+        "https://hauntedattractionnetwork.com/christmas-popcorn-buckets/"
       ],
       "image": "images/regal-werwulf-werwulf-popcorn-bucket-werewolf-paw.jpg",
       "firstSeen": "2026-11-25T12:41:29.024Z",
-      "lastSeen": "2026-11-29T12:41:17.779Z"
+      "lastSeen": "2026-12-01T12:41:29.978Z"
+    },
+    {
+      "id": "amc-jumanji-open-world-board-game-popcorn-collectible",
+      "movie": "Jumanji: Open World",
+      "name": "Board Game Popcorn Collectible",
+      "design": "board game tin",
+      "chain": "AMC",
+      "availableDate": "2026-12-24",
+      "dateNote": "in theaters only starting Thursday Dec 24 per Haunted Attraction Network (Nov 30); Fantasy Land News says AMC gave no sale date",
+      "movieReleaseDate": "2026-12-25",
+      "price": null,
+      "purchaseNotes": "Includes popcorn (gourmet excluded, no Stubs upgrades); in theaters only, while supplies last",
+      "description": "Tin styled like the Jumanji game box (explorer, elephant, rhino and monkey on the lid) that opens into a playable game board with a green Jumanji gem in the center. AMC's version has magnetic game pieces.",
+      "kids": false,
+      "imageUrl": "https://hauntedattractionnetwork.com/wp-content/uploads/jumanji-open-world-board-game-tin-amc-2400.jpg",
+      "sources": [
+        "https://hauntedattractionnetwork.com/jumanji-popcorn-bucket/",
+        "https://www.fantasylandnews.com/2026/11/30/jumanji-open-world-popcorn-buckets-regal-amc-cinemark/",
+        "https://hauntedattractionnetwork.com/christmas-popcorn-buckets/"
+      ],
+      "image": "images/amc-jumanji-open-world-board-game-popcorn-collectible.jpg",
+      "firstSeen": "2026-12-01T12:41:29.978Z",
+      "lastSeen": "2026-12-01T12:41:29.978Z"
     },
     {
       "id": "amc-werwulf-claw-collectible",
@@ -704,7 +798,7 @@
       ],
       "image": "images/amc-werwulf-claw-collectible.jpg",
       "firstSeen": "2026-11-25T12:41:29.024Z",
-      "lastSeen": "2026-11-29T12:41:17.779Z"
+      "lastSeen": "2026-12-01T12:41:29.978Z"
     },
     {
       "id": "regal-dune-part-three-spacing-guild-navigator-bucket",
@@ -712,7 +806,7 @@
       "name": "Spacing Guild Navigator Popcorn Bucket",
       "chain": "Regal",
       "availableDate": null,
-      "dateNote": "December 2026; exact date still not announced as of Nov 29 (Regal says \"this December\"; Haunted Attraction Network, updated Nov 25, gives no day; AMC Dune and Regal Doomsday items start Dec 17)",
+      "dateNote": "December 2026; exact date still not announced as of Dec 1 (Haunted Attraction Network, updated Nov 30, still says \"this December\"; AMC Dune and Regal Doomsday items start Dec 17)",
       "movieReleaseDate": "2026-12-18",
       "price": null,
       "purchaseNotes": "Comes with large popcorn",
@@ -728,7 +822,7 @@
       ],
       "image": "images/regal-dune-part-three-spacing-guild-navigator-bucket.png",
       "firstSeen": "2026-11-11T21:23:20.282Z",
-      "lastSeen": "2026-11-29T12:41:17.779Z",
+      "lastSeen": "2026-12-01T12:41:29.978Z",
       "design": "navigator vessel",
       "kids": false
     },
@@ -738,7 +832,7 @@
       "name": "Dune Collectible Combo bucket",
       "chain": "Regal",
       "availableDate": null,
-      "dateNote": "December 2026; exact date still not announced as of Nov 29 (Regal says \"this December\"; Haunted Attraction Network, updated Nov 25, gives no day; AMC Dune and Regal Doomsday items start Dec 17)",
+      "dateNote": "December 2026; exact date still not announced as of Dec 1 (Haunted Attraction Network, updated Nov 30, still says \"this December\"; AMC Dune and Regal Doomsday items start Dec 17)",
       "movieReleaseDate": "2026-12-18",
       "price": null,
       "purchaseNotes": "Filled with popcorn and soda, select theaters",
@@ -752,7 +846,7 @@
       ],
       "image": "images/regal-dune-part-three-dune-collectible-combo-bucket.jpg",
       "firstSeen": "2026-11-11T22:39:11.949Z",
-      "lastSeen": "2026-11-29T12:41:17.779Z",
+      "lastSeen": "2026-12-01T12:41:29.978Z",
       "design": "dune collectible combo",
       "kids": false
     },
