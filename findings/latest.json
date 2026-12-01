@@ -1,119 +1,9 @@
 {
   "buckets": [
     {
-      "existingId": "regal-focker-in-law-lie-detector-popcorn-bucket",
-      "movie": "Focker In-Law",
-      "name": "Lie Detector Popcorn Bucket",
-      "design": "lie detector",
-      "chain": "Regal",
-      "availableDate": "2026-11-24",
-      "dateNote": "select theaters starting Nov 24 (Fantasy Land News, Nov 22); Regal promo page did not list the bucket as of Nov 11",
-      "movieReleaseDate": "2026-11-25",
-      "price": null,
-      "purchaseNotes": "Comes with large popcorn, select theaters, while supplies last",
-      "description": "Tan briefcase-style polygraph machine with readout sheet, knobs, gauge and finger sensor; knob panel lifts to reach popcorn.",
-      "kids": false,
-      "imageUrl": "https://www.fantasylandnews.com/wp-content/uploads/2026/11/851718181_975102561873634_2689870036739688287_n-675x900.jpg",
-      "sources": [
-        "https://www.fantasylandnews.com/2026/11/05/focker-in-law-lie-detector-popcorn-bucket-regal-cinemark/",
-        "https://www.fantasylandnews.com/2026/11/11/focker-in-law-lie-detector-popcorn-bucket-on-sale-cinemark-fandango/",
-        "https://hauntedattractionnetwork.com/focker-in-law-popcorn-bucket/"
-      ]
-    },
-    {
-      "existingId": "regal-hexed-hexed-collectible-popcorn-bucket-cauldron",
-      "movie": "Hexed",
-      "name": "Hexed Collectible Popcorn Bucket (cauldron)",
-      "design": "cauldron",
-      "chain": "Regal",
-      "availableDate": "2026-11-24",
-      "dateNote": "arrives Nov 24 at select theaters",
-      "movieReleaseDate": "2026-11-25",
-      "price": null,
-      "purchaseNotes": "Large popcorn, select theaters, while supplies last",
-      "description": "Black three-legged witch's cauldron with ring handles and the Hexed logo.",
-      "kids": false,
-      "imageUrl": "https://www.fantasylandnews.com/wp-content/uploads/2026/10/Disneys-Hexed-Cauldron-Popcorn-Bucket-Is-Coming-to-Regal-AMC-and-Cinemark-1.jpg",
-      "sources": [
-        "https://hauntedattractionnetwork.com/hexed-popcorn-bucket/",
-        "https://www.regmovies.com/promotions/hexed",
-        "https://www.fantasylandnews.com/2026/10/20/disneys-hexed-cauldron-popcorn-bucket-is-coming-to-regal-amc-and-cinemark/",
-        "https://piratesandprincesses.net/disneys-hexed-gets-a-cauldron-popcorn-bucket-at-4-theater-chains/",
-        "https://www.fantasylandnews.com/movie-theater-popcorn-buckets/",
-        "https://www.laughingplace.com/disney-entertainment/hexed-movie-theater-popcorn-buckets-collectibles-2026/",
-        "https://www.fantasylandnews.com/2026/11/23/disney-hexed-merch-popcorn-buckets-funko-books-billie-meet-and-greet/"
-      ]
-    },
-    {
-      "existingId": "regal-hexed-collectible-combo-character-tub",
-      "movie": "Hexed",
-      "name": "Collectible Combo (character tub)",
-      "design": "hexed collectible combo",
-      "chain": "Regal",
-      "availableDate": "2026-11-24",
-      "dateNote": null,
-      "movieReleaseDate": "2026-11-25",
-      "price": null,
-      "purchaseNotes": "Filled with popcorn and soda",
-      "description": "Popcorn tub and cup plus 1 of 3 drink toppers (Billie, Bucket or Beef Roger).",
-      "kids": false,
-      "imageUrl": "https://hauntedattractionnetwork.com/wp-content/uploads/regal-hexed-combo.jpg",
-      "sources": [
-        "https://hauntedattractionnetwork.com/hexed-popcorn-bucket/",
-        "https://www.regmovies.com/promotions/hexed",
-        "https://www.fantasylandnews.com/2026/10/20/disneys-hexed-cauldron-popcorn-bucket-is-coming-to-regal-amc-and-cinemark/",
-        "https://wdwnt.com/2026/10/hexed-tickets-now-on-sale-cauldron-popcorn-bucket-and-more-novelties-coming-soon-to-theaters/",
-        "https://piratesandprincesses.net/disneys-hexed-gets-a-cauldron-popcorn-bucket-at-4-theater-chains/",
-        "https://www.laughingplace.com/disney-entertainment/hexed-movie-theater-popcorn-buckets-collectibles-2026/",
-        "https://www.fantasylandnews.com/movie-theater-popcorn-buckets/"
-      ]
-    },
-    {
-      "existingId": "amc-the-further-mis-adventures-of-cliff-booth-cliff-booth-popcorn-bucket",
-      "movie": "The Further Mis-Adventures of Cliff Booth",
-      "name": "Cliff Booth popcorn bucket",
-      "design": "palm tree tub",
-      "chain": "AMC",
-      "availableDate": "2026-11-24",
-      "dateNote": "in theaters for the film's two-week IMAX run",
-      "movieReleaseDate": "2026-11-25",
-      "price": null,
-      "purchaseNotes": "In theaters only, comes with popcorn (gourmet excluded), while supplies last; AMC Stubs upgrades do not apply; AMC exclusive",
-      "description": "Cream tub wrapped in orange, red and yellow palm trees, with the Cliff Booth logo using aviator sunglasses for the O's and \"IMAX at AMC\".",
-      "kids": false,
-      "imageUrl": "https://hauntedattractionnetwork.com/wp-content/uploads/amc-cliff-booth-popcorn-bucket-souvenir-cup.jpg",
-      "sources": [
-        "https://hauntedattractionnetwork.com/cliff-booth-popcorn-bucket/",
-        "https://www.fantasylandnews.com/2026/11/13/amc-cliff-booth-popcorn-bucket-and-free-imax-lobby-cards-arrive-for-thanksgiving-week/"
-      ]
-    },
-    {
-      "existingId": "amc-hexed-bucket-cauldron",
-      "movie": "Hexed",
-      "name": "\"Bucket\" cauldron",
-      "design": "cauldron",
-      "chain": "AMC",
-      "availableDate": "2026-11-25",
-      "dateNote": "AMC starting Wednesday Nov 25 (opening day), per Fantasy Land News Nov 23",
-      "movieReleaseDate": "2026-11-25",
-      "price": null,
-      "purchaseNotes": "Comes with popcorn; Kettle Corn extra; Stubs upgrades don't apply",
-      "description": "Black witch's cauldron with the Hexed logo.",
-      "kids": false,
-      "imageUrl": "https://www.fantasylandnews.com/wp-content/uploads/2026/11/Disneys-Hexed-Takes-Over-AMC-Disney-Springs-Ahead-of-Its-November-25-Release.jpg",
-      "sources": [
-        "https://www.fantasylandnews.com/2026/11/11/hexed-amc-disney-springs-takeover-photo-op-popcorn-bucket/",
-        "https://www.fantasylandnews.com/2026/10/20/disneys-hexed-cauldron-popcorn-bucket-is-coming-to-regal-amc-and-cinemark/",
-        "https://www.fantasylandnews.com/movie-theater-popcorn-buckets/",
-        "https://www.laughingplace.com/disney-entertainment/hexed-movie-theater-popcorn-buckets-collectibles-2026/",
-        "https://www.fantasylandnews.com/2026/11/23/disney-hexed-merch-popcorn-buckets-funko-books-billie-meet-and-greet/"
-      ]
-    },
-    {
       "existingId": "amc-avengers-doomsday-avengers-doomsday-collectible-bucket",
       "movie": "Avengers: Doomsday",
       "name": "Doctor Doom Collectible",
-      "design": "doctor doom statue",
       "chain": "AMC",
       "availableDate": "2026-12-17",
       "dateNote": "with Thursday previews",
@@ -121,7 +11,6 @@
       "price": null,
       "purchaseNotes": "In theaters only, while supplies last; includes popcorn (gourmet excluded); comicbasics says an LED version lights up",
       "description": "Waist-up Doom with arms crossed and glowing green eyes.",
-      "kids": false,
       "imageUrl": "https://www.fantasylandnews.com/wp-content/uploads/2026/10/870911148_1848658606128965_2794902179215616533_n.jpg",
       "sources": [
         "https://hauntedattractionnetwork.com/dune-avengers-doomsday-popcorn-buckets/",
@@ -131,13 +20,14 @@
         "https://www.comicbasics.com/every-avengers-doomsday-theater-merch-item-revealed-at-amc-regal-and-cinemark/",
         "https://www.comicbasics.com/?p=202629",
         "https://nerdsnack.com/avengers-doomsday-dune-3-popcorn-buckets/"
-      ]
+      ],
+      "design": "doctor doom statue",
+      "kids": false
     },
     {
       "existingId": "amc-avengers-doomsday-sentinel-head",
       "movie": "Avengers: Doomsday",
       "name": "Sentinel Head",
-      "design": "sentinel head",
       "chain": "AMC",
       "availableDate": "2026-12-17",
       "dateNote": null,
@@ -145,7 +35,6 @@
       "price": null,
       "purchaseNotes": "Includes popcorn",
       "description": "Purple Sentinel robot head with green eyes.",
-      "kids": false,
       "imageUrl": "https://hauntedattractionnetwork.com/wp-content/uploads/amc-doomsday-collectibles.jpg",
       "sources": [
         "https://hauntedattractionnetwork.com/dune-avengers-doomsday-popcorn-buckets/",
@@ -154,13 +43,14 @@
         "https://www.fantasylandnews.com/2026/10/29/avengers-doomsday-popcorn-buckets-regal-amc-cinemark/",
         "https://www.comicbasics.com/?p=202629",
         "https://nerdsnack.com/avengers-doomsday-dune-3-popcorn-buckets/"
-      ]
+      ],
+      "design": "sentinel head",
+      "kids": false
     },
     {
       "existingId": "amc-avengers-doomsday-team-icon-collectible",
       "movie": "Avengers: Doomsday",
       "name": "Team Icon Collectible",
-      "design": "team icon hexagon",
       "chain": "AMC",
       "availableDate": "2026-12-17",
       "dateNote": null,
@@ -168,7 +58,6 @@
       "price": null,
       "purchaseNotes": "Includes popcorn",
       "description": "Glowing hexagon in three designs (Avengers \"A\", X-Men \"X\", Doom).",
-      "kids": false,
       "imageUrl": "https://hauntedattractionnetwork.com/wp-content/uploads/amc-doomsday-collectibles.jpg",
       "sources": [
         "https://hauntedattractionnetwork.com/dune-avengers-doomsday-popcorn-buckets/",
@@ -178,13 +67,14 @@
         "https://www.fantasylandnews.com/2026/10/29/avengers-doomsday-popcorn-buckets-regal-amc-cinemark/",
         "https://www.comicbasics.com/?p=202629",
         "https://nerdsnack.com/avengers-doomsday-dune-3-popcorn-buckets/"
-      ]
+      ],
+      "design": "team icon hexagon",
+      "kids": false
     },
     {
       "existingId": "regal-avengers-doomsday-doom-s-throne-bucket",
       "movie": "Avengers: Doomsday",
       "name": "Doom's Throne Popcorn Container",
-      "design": "doom throne",
       "chain": "Regal",
       "availableDate": "2026-12-17",
       "dateNote": "select theaters starting Dec 17",
@@ -192,7 +82,6 @@
       "price": null,
       "purchaseNotes": "Comes with large popcorn, select theaters",
       "description": "Doom seated on a throne atop a glowing green base.",
-      "kids": false,
       "imageUrl": "https://www.fantasylandnews.com/wp-content/uploads/2026/10/doom-throne-1352x900.webp",
       "sources": [
         "https://www.comicbasics.com/?p=200163",
@@ -203,13 +92,14 @@
         "https://www.fantasylandnews.com/2026/10/29/avengers-doomsday-popcorn-buckets-regal-amc-cinemark/",
         "https://www.comicbasics.com/?p=202629",
         "https://nerdsnack.com/avengers-doomsday-dune-3-popcorn-buckets/"
-      ]
+      ],
+      "design": "doom throne",
+      "kids": false
     },
     {
       "existingId": "regal-avengers-doomsday-doctor-doom-statue",
       "movie": "Avengers: Doomsday",
       "name": "Doctor Doom Statue",
-      "design": "doctor doom statue",
       "chain": "Regal",
       "availableDate": "2026-12-17",
       "dateNote": null,
@@ -217,7 +107,6 @@
       "price": null,
       "purchaseNotes": "Comes with large popcorn",
       "description": "Waist-up Doom with arms crossed; popcorn goes in through the back.",
-      "kids": false,
       "imageUrl": "https://www.fantasylandnews.com/wp-content/uploads/2026/10/doom-popcorn-bucket-1352x900.webp",
       "sources": [
         "https://hauntedattractionnetwork.com/dune-avengers-doomsday-popcorn-buckets/",
@@ -226,13 +115,14 @@
         "https://www.fantasylandnews.com/2026/10/31/regal-avengers-doomsday-popcorn-buckets-magic-card-3d-glasses/",
         "https://www.comicbasics.com/?p=202629",
         "https://nerdsnack.com/avengers-doomsday-dune-3-popcorn-buckets/"
-      ]
+      ],
+      "design": "doctor doom statue",
+      "kids": false
     },
     {
       "existingId": "regal-avengers-doomsday-collectible-combo-and-premium-collectible-combo",
       "movie": "Avengers: Doomsday",
       "name": "Collectible Combo and Premium Collectible Combo",
-      "design": "avengers collectible combo",
       "chain": "Regal",
       "availableDate": "2026-12-17",
       "dateNote": null,
@@ -240,19 +130,19 @@
       "price": null,
       "purchaseNotes": "Both filled with popcorn and soda",
       "description": "Premium: stone-look tin with Avengers logo plus cup topped with tiny Doom on throne. Standard: tin and cup printed with heroes.",
-      "kids": false,
       "imageUrl": "https://www.fantasylandnews.com/wp-content/uploads/2026/10/866725609_1422305286152634_3896925503307110699_n.jpg",
       "sources": [
         "https://www.fantasylandnews.com/movie-theater-popcorn-buckets/",
         "https://www.fantasylandnews.com/2026/10/29/avengers-doomsday-popcorn-buckets-regal-amc-cinemark/",
         "https://nerdsnack.com/avengers-doomsday-dune-3-popcorn-buckets/"
-      ]
+      ],
+      "design": "avengers collectible combo",
+      "kids": false
     },
     {
       "existingId": "amc-dune-part-three-sandworm-popcorn-bucket",
       "movie": "Dune: Part Three",
       "name": "Double sandworm bucket",
-      "design": "double sandworm",
       "chain": "AMC",
       "availableDate": "2026-12-17",
       "dateNote": "with Thursday previews",
@@ -260,7 +150,6 @@
       "price": null,
       "purchaseNotes": "Includes popcorn (gourmet extra)",
       "description": "Cream tub showing Fremen walking the dunes, with two open-mouthed sandworms rising from the lid.",
-      "kids": false,
       "imageUrl": "https://www.fantasylandnews.com/wp-content/uploads/2026/10/AMCs-Dune_-Part-Three-Popcorn-Bucket-Is-for-the-Guys-and-This-Time-It-Has-Two-Holes-1600x900.jpg",
       "sources": [
         "https://attractionsmagazine.com/dune-part-three-popcorn-bucketsk-collectibles/",
@@ -269,13 +158,14 @@
         "https://www.fantasylandnews.com/2026/10/29/dune-part-three-popcorn-buckets-revealed-copper-sandworm-double-sandworm-and-thumper-cup/",
         "https://www.fantasylandnews.com/2026/10/30/amcs-dune-part-three-popcorn-bucket-is-for-the-guys-and-this-time-it-has-two-holes/",
         "https://nerdsnack.com/avengers-doomsday-dune-3-popcorn-buckets/"
-      ]
+      ],
+      "design": "double sandworm",
+      "kids": false
     },
     {
       "existingId": "amc-dune-part-three-sandworm-thumper-container",
       "movie": "Dune: Part Three",
       "name": "Sandworm \"thumper\" container",
-      "design": "sandworm thumper",
       "chain": "AMC",
       "availableDate": "2026-12-17",
       "dateNote": "in theaters Dec 17; Fantasy Land News (Nov 22) lists it as a collectible tin with a working thumper on the lid, i.e. a popcorn container",
@@ -283,7 +173,6 @@
       "price": null,
       "purchaseNotes": null,
       "description": "Sandworm rising from the lid, with a thumper on the side that \"really thumps.\"",
-      "kids": false,
       "imageUrl": "https://www.fantasylandnews.com/wp-content/uploads/2026/10/Dune-Part-3-Popcorn-Buckets.jpg",
       "sources": [
         "https://www.fantasylandnews.com/2026/10/29/dune-part-three-popcorn-buckets-revealed-copper-sandworm-double-sandworm-and-thumper-cup/",
@@ -291,21 +180,21 @@
         "https://hauntedattractionnetwork.com/dune-avengers-doomsday-popcorn-buckets/",
         "https://nerdsnack.com/avengers-doomsday-dune-3-popcorn-buckets/",
         "https://www.fantasylandnews.com/2026/11/22/dune-part-three-amc-popcorn-buckets-go-on-sale-december-17-full-lineup-and-exclusives/"
-      ]
+      ],
+      "kids": false,
+      "design": "sandworm thumper"
     },
     {
       "existingId": "regal-dune-part-three-spacing-guild-navigator-bucket",
       "movie": "Dune: Part Three",
       "name": "Spacing Guild Navigator Popcorn Bucket",
-      "design": "navigator vessel",
       "chain": "Regal",
       "availableDate": null,
-      "dateNote": "December 2026; exact date still not announced as of Nov 29 (Regal says \"this December\"; Haunted Attraction Network, updated Nov 25, gives no day; AMC Dune and Regal Doomsday items start Dec 17)",
+      "dateNote": "December 2026; exact date still not announced as of Dec 1 (Haunted Attraction Network, updated Nov 30, still says \"this December\"; AMC Dune and Regal Doomsday items start Dec 17)",
       "movieReleaseDate": "2026-12-18",
       "price": null,
       "purchaseNotes": "Comes with large popcorn",
       "description": "Tall bronze/copper ridged vessel with a red oval near the top and a small side door for popcorn.",
-      "kids": false,
       "imageUrl": "https://www.fantasylandnews.com/wp-content/uploads/2026/10/dune-high-end-1352x900.webp",
       "sources": [
         "https://attractionsmagazine.com/dune-part-three-popcorn-bucketsk-collectibles/",
@@ -314,28 +203,30 @@
         "https://www.fantasylandnews.com/movie-theater-popcorn-buckets/",
         "https://www.enstarz.com/articles/246375/20261101/dune-part-three-popcorn-buckets-amc-regal-cinemark.htm",
         "https://nerdsnack.com/avengers-doomsday-dune-3-popcorn-buckets/"
-      ]
+      ],
+      "design": "navigator vessel",
+      "kids": false
     },
     {
       "existingId": "regal-dune-part-three-dune-collectible-combo-bucket",
       "movie": "Dune: Part Three",
       "name": "Dune Collectible Combo bucket",
-      "design": "dune collectible combo",
       "chain": "Regal",
       "availableDate": null,
-      "dateNote": "December 2026; exact date still not announced as of Nov 29 (Regal says \"this December\"; Haunted Attraction Network, updated Nov 25, gives no day; AMC Dune and Regal Doomsday items start Dec 17)",
+      "dateNote": "December 2026; exact date still not announced as of Dec 1 (Haunted Attraction Network, updated Nov 30, still says \"this December\"; AMC Dune and Regal Doomsday items start Dec 17)",
       "movieReleaseDate": "2026-12-18",
       "price": null,
       "purchaseNotes": "Filled with popcorn and soda, select theaters",
       "description": "Popcorn tub and cup with desert art.",
-      "kids": false,
       "imageUrl": "https://hauntedattractionnetwork.com/wp-content/uploads/regal-x-hvztycox0aaj-t-.jpg",
       "sources": [
         "https://hauntedattractionnetwork.com/dune-avengers-doomsday-popcorn-buckets/",
         "https://www.fantasylandnews.com/2026/10/30/regals-dune-bucket-is-for-the-ladies-batteries-not-included-extra-butter-recommended/",
         "https://www.enstarz.com/articles/246375/20261101/dune-part-three-popcorn-buckets-amc-regal-cinemark.htm",
         "https://nerdsnack.com/avengers-doomsday-dune-3-popcorn-buckets/"
-      ]
+      ],
+      "design": "dune collectible combo",
+      "kids": false
     },
     {
       "existingId": "regal-werwulf-werwulf-popcorn-bucket-werewolf-paw",
@@ -355,7 +246,8 @@
         "https://hauntedattractionnetwork.com/werwulf-popcorn-bucket/",
         "https://attractionsmagazine.com/werwulf-popcorn-bucket-2026/",
         "https://www.comicbasics.com/werwulf-gets-a-bloody-claw-popcorn-bucket-ahead-of-its-christmas-release/",
-        "https://creepycatalog.com/robert-eggers-werwulf-gets-a-werewolf-paw-popcorn-bucket-before-its-christmas-day-release/"
+        "https://creepycatalog.com/robert-eggers-werwulf-gets-a-werewolf-paw-popcorn-bucket-before-its-christmas-day-release/",
+        "https://hauntedattractionnetwork.com/christmas-popcorn-buckets/"
       ]
     },
     {
@@ -377,6 +269,87 @@
         "https://attractionsmagazine.com/werwulf-popcorn-bucket-2026/",
         "https://www.comicbasics.com/werwulf-gets-a-bloody-claw-popcorn-bucket-ahead-of-its-christmas-release/",
         "https://creepycatalog.com/robert-eggers-werwulf-gets-a-werewolf-paw-popcorn-bucket-before-its-christmas-day-release/"
+      ]
+    },
+    {
+      "existingId": null,
+      "movie": "Jumanji: Open World",
+      "name": "Board Game Popcorn Tin",
+      "design": "board game tin",
+      "chain": "Regal",
+      "availableDate": "2026-12-18",
+      "dateNote": "as early as Dec 18 at select theaters, a week before the Dec 25 opening",
+      "movieReleaseDate": "2026-12-25",
+      "price": null,
+      "purchaseNotes": "Comes with large popcorn, animal game pieces and a Regal-exclusive orange game piece; select theaters, while supplies last",
+      "description": "Tin styled like the Jumanji game box (explorer, elephant, rhino and monkey on the lid) that opens into a playable game board with a green Jumanji gem in the center.",
+      "kids": false,
+      "imageUrl": "https://www.fantasylandnews.com/wp-content/uploads/2026/11/Regal-Jumanji-Open-World-Popcorn-Buckets-1600x900.jpg",
+      "sources": [
+        "https://www.fantasylandnews.com/2026/11/30/jumanji-open-world-popcorn-buckets-regal-amc-cinemark/",
+        "https://hauntedattractionnetwork.com/jumanji-popcorn-bucket/",
+        "https://letsscream.com/jumanji-open-world-popcorn-bucket-tin-regal-collectibles/",
+        "https://hauntedattractionnetwork.com/christmas-popcorn-buckets/"
+      ]
+    },
+    {
+      "existingId": null,
+      "movie": "Jumanji: Open World",
+      "name": "Retro TV Popcorn Bucket",
+      "design": "retro tv",
+      "chain": "Regal",
+      "availableDate": "2026-12-18",
+      "dateNote": "as early as Dec 18 at select theaters",
+      "movieReleaseDate": "2026-12-25",
+      "price": null,
+      "purchaseNotes": "Regal exclusive; comes with large popcorn; select theaters, while supplies last",
+      "description": "Black tube TV with the four heroes in 8-bit style on a light-up screen and a Jumanji tape in the VCR slot; popcorn goes in the back.",
+      "kids": false,
+      "imageUrl": null,
+      "sources": [
+        "https://www.fantasylandnews.com/2026/11/30/jumanji-open-world-popcorn-buckets-regal-amc-cinemark/",
+        "https://hauntedattractionnetwork.com/jumanji-popcorn-bucket/",
+        "https://letsscream.com/jumanji-open-world-popcorn-bucket-tin-regal-collectibles/"
+      ]
+    },
+    {
+      "existingId": null,
+      "movie": "Jumanji: Open World",
+      "name": "Collectible Combo",
+      "design": "jumanji collectible combo",
+      "chain": "Regal",
+      "availableDate": "2026-12-18",
+      "dateNote": "as early as Dec 18 at select theaters",
+      "movieReleaseDate": "2026-12-25",
+      "price": null,
+      "purchaseNotes": "Filled with popcorn and soda; includes matching cup",
+      "description": "Popcorn tub with 8-bit hero art and \"INSERT COINS\", with a hexagon \"Press Start\" lid.",
+      "kids": false,
+      "imageUrl": null,
+      "sources": [
+        "https://www.fantasylandnews.com/2026/11/30/jumanji-open-world-popcorn-buckets-regal-amc-cinemark/",
+        "https://hauntedattractionnetwork.com/jumanji-popcorn-bucket/",
+        "https://letsscream.com/jumanji-open-world-popcorn-bucket-tin-regal-collectibles/"
+      ]
+    },
+    {
+      "existingId": null,
+      "movie": "Jumanji: Open World",
+      "name": "Board Game Popcorn Collectible",
+      "design": "board game tin",
+      "chain": "AMC",
+      "availableDate": "2026-12-24",
+      "dateNote": "in theaters only starting Thursday Dec 24 per Haunted Attraction Network (Nov 30); Fantasy Land News says AMC gave no sale date",
+      "movieReleaseDate": "2026-12-25",
+      "price": null,
+      "purchaseNotes": "Includes popcorn (gourmet excluded, no Stubs upgrades); in theaters only, while supplies last",
+      "description": "Tin styled like the Jumanji game box (explorer, elephant, rhino and monkey on the lid) that opens into a playable game board with a green Jumanji gem in the center. AMC's version has magnetic game pieces.",
+      "kids": false,
+      "imageUrl": "https://hauntedattractionnetwork.com/wp-content/uploads/jumanji-open-world-board-game-tin-amc-2400.jpg",
+      "sources": [
+        "https://hauntedattractionnetwork.com/jumanji-popcorn-bucket/",
+        "https://www.fantasylandnews.com/2026/11/30/jumanji-open-world-popcorn-buckets-regal-amc-cinemark/",
+        "https://hauntedattractionnetwork.com/christmas-popcorn-buckets/"
       ]
     }
   ]
