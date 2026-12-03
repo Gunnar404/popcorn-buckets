@@ -190,7 +190,7 @@
       "name": "Spacing Guild Navigator Popcorn Bucket",
       "chain": "Regal",
       "availableDate": null,
-      "dateNote": "December 2026; exact date still not announced as of Dec 1 (Haunted Attraction Network, updated Nov 30, still says \"this December\"; AMC Dune and Regal Doomsday items start Dec 17)",
+      "dateNote": "December 2026; exact date still not announced as of Dec 3 (Haunted Attraction Network, updated Dec 2, still says \"this December\"; AMC Dune and Regal Doomsday items start Dec 17)",
       "movieReleaseDate": "2026-12-18",
       "price": null,
       "purchaseNotes": "Comes with large popcorn",
@@ -213,7 +213,7 @@
       "name": "Dune Collectible Combo bucket",
       "chain": "Regal",
       "availableDate": null,
-      "dateNote": "December 2026; exact date still not announced as of Dec 1 (Haunted Attraction Network, updated Nov 30, still says \"this December\"; AMC Dune and Regal Doomsday items start Dec 17)",
+      "dateNote": "December 2026; exact date still not announced as of Dec 3 (Haunted Attraction Network, updated Dec 2, still says \"this December\"; AMC Dune and Regal Doomsday items start Dec 17)",
       "movieReleaseDate": "2026-12-18",
       "price": null,
       "purchaseNotes": "Filled with popcorn and soda, select theaters",
@@ -272,7 +272,7 @@
       ]
     },
     {
-      "existingId": null,
+      "existingId": "regal-jumanji-open-world-board-game-popcorn-tin",
       "movie": "Jumanji: Open World",
       "name": "Board Game Popcorn Tin",
       "design": "board game tin",
@@ -293,7 +293,7 @@
       ]
     },
     {
-      "existingId": null,
+      "existingId": "regal-jumanji-open-world-retro-tv-popcorn-bucket",
       "movie": "Jumanji: Open World",
       "name": "Retro TV Popcorn Bucket",
       "design": "retro tv",
@@ -305,7 +305,7 @@
       "purchaseNotes": "Regal exclusive; comes with large popcorn; select theaters, while supplies last",
       "description": "Black tube TV with the four heroes in 8-bit style on a light-up screen and a Jumanji tape in the VCR slot; popcorn goes in the back.",
       "kids": false,
-      "imageUrl": null,
+      "imageUrl": "https://www.fantasylandnews.com/wp-content/uploads/2026/11/Jumanji-Board-Game-Popcorn-Tin-Is-Coming-to-Regal-AMC-and-Cinemark-for-Christmas.jpg",
       "sources": [
         "https://www.fantasylandnews.com/2026/11/30/jumanji-open-world-popcorn-buckets-regal-amc-cinemark/",
         "https://hauntedattractionnetwork.com/jumanji-popcorn-bucket/",
@@ -313,7 +313,7 @@
       ]
     },
     {
-      "existingId": null,
+      "existingId": "regal-jumanji-open-world-collectible-combo",
       "movie": "Jumanji: Open World",
       "name": "Collectible Combo",
       "design": "jumanji collectible combo",
@@ -325,7 +325,7 @@
       "purchaseNotes": "Filled with popcorn and soda; includes matching cup",
       "description": "Popcorn tub with 8-bit hero art and \"INSERT COINS\", with a hexagon \"Press Start\" lid.",
       "kids": false,
-      "imageUrl": null,
+      "imageUrl": "https://www.fantasylandnews.com/wp-content/uploads/2026/11/Jumanji-Board-Game-Popcorn-Tin-Is-Coming-to-Regal-AMC-and-Cinemark-for-Christmas.jpg",
       "sources": [
         "https://www.fantasylandnews.com/2026/11/30/jumanji-open-world-popcorn-buckets-regal-amc-cinemark/",
         "https://hauntedattractionnetwork.com/jumanji-popcorn-bucket/",
@@ -333,7 +333,7 @@
       ]
     },
     {
-      "existingId": null,
+      "existingId": "amc-jumanji-open-world-board-game-popcorn-collectible",
       "movie": "Jumanji: Open World",
       "name": "Board Game Popcorn Collectible",
       "design": "board game tin",
@@ -350,6 +350,26 @@
         "https://hauntedattractionnetwork.com/jumanji-popcorn-bucket/",
         "https://www.fantasylandnews.com/2026/11/30/jumanji-open-world-popcorn-buckets-regal-amc-cinemark/",
         "https://hauntedattractionnetwork.com/christmas-popcorn-buckets/"
+      ]
+    },
+    {
+      "existingId": null,
+      "movie": "Elf",
+      "name": "Giant Popcorn Mug",
+      "design": "giant coffee mug",
+      "chain": "Regal",
+      "availableDate": null,
+      "dateNote": "on sale at select Regal theaters as of Dec 1 (Haunted Attraction Network); exact start date not stated",
+      "movieReleaseDate": "2026-11-27",
+      "price": null,
+      "purchaseNotes": "Comes with a large popcorn; select theaters, while supplies last; tied to Regal holiday-classics (HS26) screenings of Elf (Nov 27, 29; Dec 5, 6, 23)",
+      "description": "Giant white mug printed \"World's Best Cup of Coffee\" used as a popcorn container.",
+      "kids": false,
+      "imageUrl": null,
+      "sources": [
+        "https://hauntedattractionnetwork.com/christmas-popcorn-buckets/",
+        "https://www.regmovies.com/promotions/holiday-offers",
+        "https://attractionsmagazine.com/regal-hs26-schedule-holiday-classic-christmas-movies-in-theaters/"
       ]
     }
   ]
