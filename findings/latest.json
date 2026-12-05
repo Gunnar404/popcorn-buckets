@@ -19,7 +19,8 @@
         "https://www.fantasylandnews.com/2026/10/29/avengers-doomsday-popcorn-buckets-regal-amc-cinemark/",
         "https://www.comicbasics.com/every-avengers-doomsday-theater-merch-item-revealed-at-amc-regal-and-cinemark/",
         "https://www.comicbasics.com/?p=202629",
-        "https://nerdsnack.com/avengers-doomsday-dune-3-popcorn-buckets/"
+        "https://nerdsnack.com/avengers-doomsday-dune-3-popcorn-buckets/",
+        "https://www.fantasylandnews.com/2026/12/04/avengers-doomsday-merchandise-lego-toys-popcorn-buckets/"
       ],
       "design": "doctor doom statue",
       "kids": false
@@ -42,7 +43,8 @@
         "https://wdwnt.com/2026/10/amc-theatres-reveals-avengers-doomsday-popcorn-bucket-collectibles/",
         "https://www.fantasylandnews.com/2026/10/29/avengers-doomsday-popcorn-buckets-regal-amc-cinemark/",
         "https://www.comicbasics.com/?p=202629",
-        "https://nerdsnack.com/avengers-doomsday-dune-3-popcorn-buckets/"
+        "https://nerdsnack.com/avengers-doomsday-dune-3-popcorn-buckets/",
+        "https://www.fantasylandnews.com/2026/12/04/avengers-doomsday-merchandise-lego-toys-popcorn-buckets/"
       ],
       "design": "sentinel head",
       "kids": false
@@ -66,7 +68,8 @@
         "https://www.comicbasics.com/every-avengers-doomsday-theater-merch-item-revealed-at-amc-regal-and-cinemark/",
         "https://www.fantasylandnews.com/2026/10/29/avengers-doomsday-popcorn-buckets-regal-amc-cinemark/",
         "https://www.comicbasics.com/?p=202629",
-        "https://nerdsnack.com/avengers-doomsday-dune-3-popcorn-buckets/"
+        "https://nerdsnack.com/avengers-doomsday-dune-3-popcorn-buckets/",
+        "https://www.fantasylandnews.com/2026/12/04/avengers-doomsday-merchandise-lego-toys-popcorn-buckets/"
       ],
       "design": "team icon hexagon",
       "kids": false
@@ -91,7 +94,8 @@
         "https://www.fantasylandnews.com/2026/10/31/regal-avengers-doomsday-popcorn-buckets-magic-card-3d-glasses/",
         "https://www.fantasylandnews.com/2026/10/29/avengers-doomsday-popcorn-buckets-regal-amc-cinemark/",
         "https://www.comicbasics.com/?p=202629",
-        "https://nerdsnack.com/avengers-doomsday-dune-3-popcorn-buckets/"
+        "https://nerdsnack.com/avengers-doomsday-dune-3-popcorn-buckets/",
+        "https://www.fantasylandnews.com/2026/12/04/avengers-doomsday-merchandise-lego-toys-popcorn-buckets/"
       ],
       "design": "doom throne",
       "kids": false
@@ -114,7 +118,8 @@
         "https://www.comicbasics.com/every-avengers-doomsday-theater-merch-item-revealed-at-amc-regal-and-cinemark/",
         "https://www.fantasylandnews.com/2026/10/31/regal-avengers-doomsday-popcorn-buckets-magic-card-3d-glasses/",
         "https://www.comicbasics.com/?p=202629",
-        "https://nerdsnack.com/avengers-doomsday-dune-3-popcorn-buckets/"
+        "https://nerdsnack.com/avengers-doomsday-dune-3-popcorn-buckets/",
+        "https://www.fantasylandnews.com/2026/12/04/avengers-doomsday-merchandise-lego-toys-popcorn-buckets/"
       ],
       "design": "doctor doom statue",
       "kids": false
@@ -134,7 +139,8 @@
       "sources": [
         "https://www.fantasylandnews.com/movie-theater-popcorn-buckets/",
         "https://www.fantasylandnews.com/2026/10/29/avengers-doomsday-popcorn-buckets-regal-amc-cinemark/",
-        "https://nerdsnack.com/avengers-doomsday-dune-3-popcorn-buckets/"
+        "https://nerdsnack.com/avengers-doomsday-dune-3-popcorn-buckets/",
+        "https://www.fantasylandnews.com/2026/12/04/avengers-doomsday-merchandise-lego-toys-popcorn-buckets/"
       ],
       "design": "avengers collectible combo",
       "kids": false
@@ -190,7 +196,7 @@
       "name": "Spacing Guild Navigator Popcorn Bucket",
       "chain": "Regal",
       "availableDate": null,
-      "dateNote": "December 2026; exact date still not announced as of Dec 3 (Haunted Attraction Network, updated Dec 2, still says \"this December\"; AMC Dune and Regal Doomsday items start Dec 17)",
+      "dateNote": "December 2026; exact date still not announced as of Dec 5 (Haunted Attraction Network, updated Dec 4, still says \"this December\"; AMC Dune and Regal Doomsday items start Dec 17)",
       "movieReleaseDate": "2026-12-18",
       "price": null,
       "purchaseNotes": "Comes with large popcorn",
@@ -213,7 +219,7 @@
       "name": "Dune Collectible Combo bucket",
       "chain": "Regal",
       "availableDate": null,
-      "dateNote": "December 2026; exact date still not announced as of Dec 3 (Haunted Attraction Network, updated Dec 2, still says \"this December\"; AMC Dune and Regal Doomsday items start Dec 17)",
+      "dateNote": "December 2026; exact date still not announced as of Dec 5 (Haunted Attraction Network, updated Dec 4, still says \"this December\"; AMC Dune and Regal Doomsday items start Dec 17)",
       "movieReleaseDate": "2026-12-18",
       "price": null,
       "purchaseNotes": "Filled with popcorn and soda, select theaters",
@@ -353,13 +359,13 @@
       ]
     },
     {
-      "existingId": null,
+      "existingId": "regal-elf-giant-popcorn-mug",
       "movie": "Elf",
       "name": "Giant Popcorn Mug",
       "design": "giant coffee mug",
       "chain": "Regal",
-      "availableDate": null,
-      "dateNote": "on sale at select Regal theaters as of Dec 1 (Haunted Attraction Network); exact start date not stated",
+      "availableDate": "2026-12-01",
+      "dateNote": "at select Regal theaters from Dec 1 per Haunted Attraction Network (updated Dec 4); Regal itself has not posted a start date",
       "movieReleaseDate": "2026-11-27",
       "price": null,
       "purchaseNotes": "Comes with a large popcorn; select theaters, while supplies last; tied to Regal holiday-classics (HS26) screenings of Elf (Nov 27, 29; Dec 5, 6, 23)",
@@ -370,6 +376,64 @@
         "https://hauntedattractionnetwork.com/christmas-popcorn-buckets/",
         "https://www.regmovies.com/promotions/holiday-offers",
         "https://attractionsmagazine.com/regal-hs26-schedule-holiday-classic-christmas-movies-in-theaters/"
+      ]
+    },
+    {
+      "existingId": null,
+      "movie": "The Angry Birds Movie 3",
+      "name": "TNT Crate popcorn bucket",
+      "design": "tnt crate",
+      "chain": "AMC",
+      "availableDate": "2026-12-23",
+      "dateNote": "in theaters only from opening day Dec 23 (Haunted Attraction Network, Dec 4); Fantasy Land News (Dec 2) said AMC had not announced yet",
+      "movieReleaseDate": "2026-12-23",
+      "price": null,
+      "purchaseNotes": "In theaters only, while supplies last; includes popcorn (gourmet excluded)",
+      "description": "Wooden-look crate stenciled \"TNT\" on the side; AMC graphic shows it full of popcorn with a Red plush on top.",
+      "kids": false,
+      "imageUrl": "https://hauntedattractionnetwork.com/wp-content/uploads/angry-birds-movie-3-popcorn-bucket-amc-concession-collectibles.jpg",
+      "sources": [
+        "https://hauntedattractionnetwork.com/angry-birds-movie-3-popcorn-bucket/",
+        "https://hauntedattractionnetwork.com/christmas-popcorn-buckets/"
+      ]
+    },
+    {
+      "existingId": null,
+      "movie": "The Angry Birds Movie 3",
+      "name": "Collectible Combo (Red tin with slingshot cup topper)",
+      "design": "red tin slingshot topper combo",
+      "chain": "Regal",
+      "availableDate": "2026-12-18",
+      "dateNote": "select Regal theaters starting Friday Dec 18, five days before the Dec 23 opening",
+      "movieReleaseDate": "2026-12-23",
+      "price": null,
+      "purchaseNotes": "Filled with popcorn and soda; cup comes with one of three slingshot toppers (Red, Silver or Olly); select theaters, while supplies last",
+      "description": "Black popcorn tin printed with Red, plus a green-lid cup with a slingshot topper on a grass patch.",
+      "kids": false,
+      "imageUrl": "https://hauntedattractionnetwork.com/wp-content/uploads/angry-birds-movie-3-popcorn-bucket-regal-collectible-combo.jpg",
+      "sources": [
+        "https://hauntedattractionnetwork.com/angry-birds-movie-3-popcorn-bucket/",
+        "https://www.fantasylandnews.com/2026/12/02/angry-birds-movie-3-popcorn-buckets/",
+        "https://hauntedattractionnetwork.com/christmas-popcorn-buckets/"
+      ]
+    },
+    {
+      "existingId": null,
+      "movie": "The Angry Birds Movie 3",
+      "name": "Kids Collectible Combo (handled bucket)",
+      "design": "kids handled bucket",
+      "chain": "Regal",
+      "availableDate": "2026-12-18",
+      "dateNote": "select Regal theaters starting Friday Dec 18",
+      "movieReleaseDate": "2026-12-23",
+      "price": null,
+      "purchaseNotes": "Kids combo filled with popcorn and soda; includes cup and one of three crazy straws; select theaters, while supplies last",
+      "description": "Smaller handled popcorn bucket with Angry Birds characters, plus cup and novelty straw.",
+      "kids": true,
+      "imageUrl": "https://hauntedattractionnetwork.com/wp-content/uploads/angry-birds-movie-3-popcorn-bucket-regal-kids-combo-blanket.jpg",
+      "sources": [
+        "https://hauntedattractionnetwork.com/angry-birds-movie-3-popcorn-bucket/",
+        "https://www.fantasylandnews.com/2026/12/02/angry-birds-movie-3-popcorn-buckets/"
       ]
     }
   ]
