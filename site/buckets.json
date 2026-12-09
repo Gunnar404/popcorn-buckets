@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T12:41:49.695Z",
+  "updatedAt": "2026-12-09T12:40:43.659Z",
   "buckets": [
     {
       "id": "amc-godzilla-minus-zero-exclusive-mystery-tin",
@@ -457,7 +457,7 @@
       "design": "giant coffee mug",
       "chain": "Regal",
       "availableDate": "2026-12-01",
-      "dateNote": "at select Regal theaters from Dec 1 per Haunted Attraction Network (updated Dec 4); Regal itself has not posted a start date",
+      "dateNote": "at select Regal theaters as of Dec 1 per Haunted Attraction Network (updated Dec 9); Regal itself has not posted a start date",
       "movieReleaseDate": "2026-11-27",
       "price": null,
       "purchaseNotes": "Comes with a large popcorn; select theaters, while supplies last; tied to Regal holiday-classics (HS26) screenings of Elf (Nov 27, 29; Dec 5, 6, 23)",
@@ -471,7 +471,7 @@
       ],
       "image": "images/regal-elf-giant-popcorn-mug.jpg",
       "firstSeen": "2026-12-03T12:42:17.854Z",
-      "lastSeen": "2026-12-07T12:41:49.695Z"
+      "lastSeen": "2026-12-09T12:40:43.659Z"
     },
     {
       "id": "amc-avengers-doomsday-avengers-doomsday-collectible-bucket",
@@ -498,7 +498,7 @@
       ],
       "image": "images/amc-avengers-doomsday-avengers-doomsday-collectible-bucket.jpg",
       "firstSeen": "2026-11-11T21:23:20.282Z",
-      "lastSeen": "2026-12-07T12:41:49.695Z",
+      "lastSeen": "2026-12-09T12:40:43.659Z",
       "design": "doctor doom statue",
       "kids": false
     },
@@ -525,7 +525,7 @@
       ],
       "image": "images/amc-avengers-doomsday-sentinel-head.jpg",
       "firstSeen": "2026-11-11T22:39:11.949Z",
-      "lastSeen": "2026-12-07T12:41:49.695Z",
+      "lastSeen": "2026-12-09T12:40:43.659Z",
       "design": "sentinel head",
       "kids": false
     },
@@ -553,7 +553,7 @@
       ],
       "image": "images/amc-avengers-doomsday-team-icon-collectible.jpg",
       "firstSeen": "2026-11-11T22:39:11.949Z",
-      "lastSeen": "2026-12-07T12:41:49.695Z",
+      "lastSeen": "2026-12-09T12:40:43.659Z",
       "design": "team icon hexagon",
       "kids": false
     },
@@ -582,7 +582,7 @@
       ],
       "image": "images/regal-avengers-doomsday-doom-s-throne-bucket.jpg",
       "firstSeen": "2026-11-11T21:23:20.282Z",
-      "lastSeen": "2026-12-07T12:41:49.695Z",
+      "lastSeen": "2026-12-09T12:40:43.659Z",
       "design": "doom throne",
       "kids": false
     },
@@ -610,7 +610,7 @@
       ],
       "image": "images/regal-avengers-doomsday-doctor-doom-statue.jpg",
       "firstSeen": "2026-11-11T22:39:11.949Z",
-      "lastSeen": "2026-12-07T12:41:49.695Z",
+      "lastSeen": "2026-12-09T12:40:43.659Z",
       "design": "doctor doom statue",
       "kids": false
     },
@@ -634,7 +634,7 @@
       ],
       "image": "images/regal-avengers-doomsday-collectible-combo-and-premium-collectible-combo.jpg",
       "firstSeen": "2026-11-11T22:39:11.949Z",
-      "lastSeen": "2026-12-07T12:41:49.695Z",
+      "lastSeen": "2026-12-09T12:40:43.659Z",
       "design": "avengers collectible combo",
       "kids": false
     },
@@ -662,7 +662,7 @@
       ],
       "image": "images/amc-dune-part-three-sandworm-popcorn-bucket.jpg",
       "firstSeen": "2026-11-11T21:23:20.282Z",
-      "lastSeen": "2026-12-07T12:41:49.695Z",
+      "lastSeen": "2026-12-09T12:40:43.659Z",
       "design": "double sandworm",
       "kids": false
     },
@@ -689,7 +689,7 @@
       ],
       "image": "images/amc-dune-part-three-sandworm-thumper-container.jpg",
       "firstSeen": "2026-11-11T22:39:11.949Z",
-      "lastSeen": "2026-12-07T12:41:49.695Z",
+      "lastSeen": "2026-12-09T12:40:43.659Z",
       "kids": false,
       "design": "sandworm thumper"
     },
@@ -715,7 +715,7 @@
       ],
       "image": "images/regal-jumanji-open-world-board-game-popcorn-tin.jpg",
       "firstSeen": "2026-12-01T12:41:29.978Z",
-      "lastSeen": "2026-12-07T12:41:49.695Z"
+      "lastSeen": "2026-12-09T12:40:43.659Z"
     },
     {
       "id": "regal-jumanji-open-world-retro-tv-popcorn-bucket",
@@ -738,7 +738,7 @@
       ],
       "image": "images/regal-jumanji-open-world-retro-tv-popcorn-bucket.jpg",
       "firstSeen": "2026-12-01T12:41:29.978Z",
-      "lastSeen": "2026-12-07T12:41:49.695Z"
+      "lastSeen": "2026-12-09T12:40:43.659Z"
     },
     {
       "id": "regal-jumanji-open-world-collectible-combo",
@@ -761,7 +761,7 @@
       ],
       "image": "images/regal-jumanji-open-world-collectible-combo.jpg",
       "firstSeen": "2026-12-01T12:41:29.978Z",
-      "lastSeen": "2026-12-07T12:41:49.695Z"
+      "lastSeen": "2026-12-09T12:40:43.659Z"
     },
     {
       "id": "regal-the-angry-birds-movie-3-collectible-combo-red-tin-with-slingshot-cup-toppe",
@@ -780,11 +780,12 @@
       "sources": [
         "https://hauntedattractionnetwork.com/angry-birds-movie-3-popcorn-bucket/",
         "https://www.fantasylandnews.com/2026/12/02/angry-birds-movie-3-popcorn-buckets/",
-        "https://hauntedattractionnetwork.com/christmas-popcorn-buckets/"
+        "https://hauntedattractionnetwork.com/christmas-popcorn-buckets/",
+        "https://attractionsmagazine.com/angry-birds-movie-3-popcorn-buckets/"
       ],
       "image": "images/regal-the-angry-birds-movie-3-collectible-combo-red-tin-with-slingshot-cup-toppe.jpg",
       "firstSeen": "2026-12-05T12:41:39.738Z",
-      "lastSeen": "2026-12-07T12:41:49.695Z"
+      "lastSeen": "2026-12-09T12:40:43.659Z"
     },
     {
       "id": "regal-the-angry-birds-movie-3-kids-collectible-combo-handled-bucket",
@@ -802,11 +803,12 @@
       "imageUrl": "https://hauntedattractionnetwork.com/wp-content/uploads/angry-birds-movie-3-popcorn-bucket-regal-kids-combo-blanket.jpg",
       "sources": [
         "https://hauntedattractionnetwork.com/angry-birds-movie-3-popcorn-bucket/",
-        "https://www.fantasylandnews.com/2026/12/02/angry-birds-movie-3-popcorn-buckets/"
+        "https://www.fantasylandnews.com/2026/12/02/angry-birds-movie-3-popcorn-buckets/",
+        "https://attractionsmagazine.com/angry-birds-movie-3-popcorn-buckets/"
       ],
       "image": "images/regal-the-angry-birds-movie-3-kids-collectible-combo-handled-bucket.jpg",
       "firstSeen": "2026-12-05T12:41:39.738Z",
-      "lastSeen": "2026-12-07T12:41:49.695Z"
+      "lastSeen": "2026-12-09T12:40:43.659Z"
     },
     {
       "id": "regal-werwulf-werwulf-popcorn-bucket-werewolf-paw",
@@ -831,7 +833,7 @@
       ],
       "image": "images/regal-werwulf-werwulf-popcorn-bucket-werewolf-paw.jpg",
       "firstSeen": "2026-11-25T12:41:29.024Z",
-      "lastSeen": "2026-12-07T12:41:49.695Z"
+      "lastSeen": "2026-12-09T12:40:43.659Z"
     },
     {
       "id": "amc-the-angry-birds-movie-3-tnt-crate-popcorn-bucket",
@@ -849,11 +851,12 @@
       "imageUrl": "https://hauntedattractionnetwork.com/wp-content/uploads/angry-birds-movie-3-popcorn-bucket-amc-concession-collectibles.jpg",
       "sources": [
         "https://hauntedattractionnetwork.com/angry-birds-movie-3-popcorn-bucket/",
-        "https://hauntedattractionnetwork.com/christmas-popcorn-buckets/"
+        "https://hauntedattractionnetwork.com/christmas-popcorn-buckets/",
+        "https://attractionsmagazine.com/angry-birds-movie-3-popcorn-buckets/"
       ],
       "image": "images/amc-the-angry-birds-movie-3-tnt-crate-popcorn-bucket.jpg",
       "firstSeen": "2026-12-05T12:41:39.738Z",
-      "lastSeen": "2026-12-07T12:41:49.695Z"
+      "lastSeen": "2026-12-09T12:40:43.659Z"
     },
     {
       "id": "amc-jumanji-open-world-board-game-popcorn-collectible",
@@ -876,7 +879,7 @@
       ],
       "image": "images/amc-jumanji-open-world-board-game-popcorn-collectible.jpg",
       "firstSeen": "2026-12-01T12:41:29.978Z",
-      "lastSeen": "2026-12-07T12:41:49.695Z"
+      "lastSeen": "2026-12-09T12:40:43.659Z"
     },
     {
       "id": "amc-werwulf-claw-collectible",
@@ -900,7 +903,7 @@
       ],
       "image": "images/amc-werwulf-claw-collectible.jpg",
       "firstSeen": "2026-11-25T12:41:29.024Z",
-      "lastSeen": "2026-12-07T12:41:49.695Z"
+      "lastSeen": "2026-12-09T12:40:43.659Z"
     },
     {
       "id": "regal-dune-part-three-spacing-guild-navigator-bucket",
@@ -908,7 +911,7 @@
       "name": "Spacing Guild Navigator Popcorn Bucket",
       "chain": "Regal",
       "availableDate": null,
-      "dateNote": "December 2026; exact date still not announced as of Dec 7 (Haunted Attraction Network updated Dec 4 and Resell Calendar Dec 6 give no date; Regal store lists it as coming soon)",
+      "dateNote": "December 2026; exact date still not announced as of Dec 9 (Haunted Attraction Network updated Dec 8 says only \"this December\"; Regal store still lists it as coming soon)",
       "movieReleaseDate": "2026-12-18",
       "price": "$42.95 online (Regal store, 105 oz, light-up, limit 3, coming soon); in-theater price not posted",
       "purchaseNotes": "Comes with large popcorn",
@@ -926,7 +929,7 @@
       ],
       "image": "images/regal-dune-part-three-spacing-guild-navigator-bucket.png",
       "firstSeen": "2026-11-11T21:23:20.282Z",
-      "lastSeen": "2026-12-07T12:41:49.695Z",
+      "lastSeen": "2026-12-09T12:40:43.659Z",
       "design": "navigator vessel",
       "kids": false
     },
@@ -936,7 +939,7 @@
       "name": "Dune Collectible Combo bucket",
       "chain": "Regal",
       "availableDate": null,
-      "dateNote": "December 2026; exact date still not announced as of Dec 7 (Haunted Attraction Network updated Dec 4 gives no date)",
+      "dateNote": "December 2026; exact date still not announced as of Dec 9 (Haunted Attraction Network updated Dec 8 gives no date)",
       "movieReleaseDate": "2026-12-18",
       "price": null,
       "purchaseNotes": "Filled with popcorn and soda, select theaters",
@@ -950,7 +953,7 @@
       ],
       "image": "images/regal-dune-part-three-dune-collectible-combo-bucket.jpg",
       "firstSeen": "2026-11-11T22:39:11.949Z",
-      "lastSeen": "2026-12-07T12:41:49.695Z",
+      "lastSeen": "2026-12-09T12:40:43.659Z",
       "design": "dune collectible combo",
       "kids": false
     },
