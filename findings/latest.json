@@ -4,13 +4,15 @@
       "existingId": "amc-avengers-doomsday-avengers-doomsday-collectible-bucket",
       "movie": "Avengers: Doomsday",
       "name": "Doctor Doom Collectible",
+      "design": "doctor doom statue",
       "chain": "AMC",
       "availableDate": "2026-12-17",
       "dateNote": "in theaters from Thursday Dec 17 with previews",
       "movieReleaseDate": "2026-12-18",
-      "price": "$84.99 in theaters (AMC Disney Springs, Dec 17); $84.95 online (AMC shop, 130 oz, light-up, limit 3; sold out online as of Dec 19-21)",
+      "price": "$84.99 in theaters (AMC Disney Springs, Dec 17); $84.95 online (AMC shop, 130 oz, light-up, limit 3; sold out online as of Dec 23)",
       "purchaseNotes": "In theaters only, while supplies last; includes popcorn (gourmet excluded); comicbasics says an LED version lights up",
       "description": "Waist-up Doom with arms crossed and glowing green eyes.",
+      "kids": false,
       "imageUrl": "https://amctheatresshop.com/cdn/shop/files/DMCHST135.1524_1_1500x.jpg",
       "sources": [
         "https://hauntedattractionnetwork.com/dune-avengers-doomsday-popcorn-buckets/",
@@ -25,22 +27,24 @@
         "https://www.fantasylandnews.com/2026/12/14/avengers-doomsday-popcorn-bucket-prices-where-to-buy-doctor-doom-bucket/",
         "https://cinemasnackprices.com/movie-theater-popcorn-buckets/",
         "https://www.fantasylandnews.com/2026/12/18/amc-shop-avengers-doomsday-dune-part-three-popcorn-buckets-online/",
-        "https://www.fantasylandnews.com/2026/12/19/regal-avengers-doomsday-popcorn-buckets-online-doom-throne-sentinel/"
-      ],
-      "design": "doctor doom statue",
-      "kids": false
+        "https://www.fantasylandnews.com/2026/12/19/regal-avengers-doomsday-popcorn-buckets-online-doom-throne-sentinel/",
+        "https://amctheatresshop.com/collections/popcorn-buckets",
+        "https://www.fantasylandnews.com/2026/12/22/doomsday-dune-popcorn-buckets-regal-amc-marcus-sales-records/"
+      ]
     },
     {
       "existingId": "amc-avengers-doomsday-sentinel-head",
       "movie": "Avengers: Doomsday",
       "name": "Sentinel Head",
+      "design": "sentinel head",
       "chain": "AMC",
       "availableDate": "2026-12-17",
       "dateNote": "in theaters only from Thursday Dec 17 (Haunted Attraction Network, updated Dec 13)",
       "movieReleaseDate": "2026-12-18",
-      "price": "$64.99 in theaters (AMC Disney Springs) and online (AMC shop, 270 oz, LED; sold out online as of Dec 21)",
+      "price": "$64.99 in theaters (AMC Disney Springs) and online (AMC shop, 270 oz, LED; sold out online as of Dec 23)",
       "purchaseNotes": "Includes popcorn; AMC exclusive; sold out at many AMC theaters on Dec 17 (Fantasy Land News, Dec 18)",
       "description": "Purple Sentinel robot head with green eyes.",
+      "kids": false,
       "imageUrl": "https://hauntedattractionnetwork.com/wp-content/uploads/amc-doomsday-collectibles.jpg",
       "sources": [
         "https://hauntedattractionnetwork.com/dune-avengers-doomsday-popcorn-buckets/",
@@ -51,22 +55,24 @@
         "https://nerdsnack.com/avengers-doomsday-dune-3-popcorn-buckets/",
         "https://www.fantasylandnews.com/2026/12/04/avengers-doomsday-merchandise-lego-toys-popcorn-buckets/",
         "https://www.fantasylandnews.com/2026/12/14/avengers-doomsday-popcorn-bucket-prices-where-to-buy-doctor-doom-bucket/",
-        "https://www.fantasylandnews.com/2026/12/18/amc-shop-avengers-doomsday-dune-part-three-popcorn-buckets-online/"
-      ],
-      "design": "sentinel head",
-      "kids": false
+        "https://www.fantasylandnews.com/2026/12/18/amc-shop-avengers-doomsday-dune-part-three-popcorn-buckets-online/",
+        "https://amctheatresshop.com/collections/popcorn-buckets",
+        "https://www.fantasylandnews.com/2026/12/22/doomsday-dune-popcorn-buckets-regal-amc-marcus-sales-records/"
+      ]
     },
     {
       "existingId": "amc-avengers-doomsday-team-icon-collectible",
       "movie": "Avengers: Doomsday",
       "name": "Team Icon Collectible",
+      "design": "team icon hexagon",
       "chain": "AMC",
       "availableDate": "2026-12-17",
       "dateNote": "in theaters only from Thursday Dec 17 (Haunted Attraction Network, updated Dec 13)",
       "movieReleaseDate": "2026-12-18",
-      "price": "$34.99 in theaters; $34.95 each online (AMC shop, 130 oz, LED; all three sold out online as of Dec 21)",
+      "price": "$34.99 in theaters; $34.95 each online (AMC shop, 130 oz, LED; all three sold out online as of Dec 23)",
       "purchaseNotes": "Includes popcorn",
       "description": "Glowing hexagon in three designs (Avengers \"A\", X-Men \"X\", Fantastic Four).",
+      "kids": false,
       "imageUrl": "https://hauntedattractionnetwork.com/wp-content/uploads/amc-doomsday-collectibles.jpg",
       "sources": [
         "https://hauntedattractionnetwork.com/dune-avengers-doomsday-popcorn-buckets/",
@@ -78,22 +84,24 @@
         "https://nerdsnack.com/avengers-doomsday-dune-3-popcorn-buckets/",
         "https://www.fantasylandnews.com/2026/12/04/avengers-doomsday-merchandise-lego-toys-popcorn-buckets/",
         "https://www.fantasylandnews.com/2026/12/14/avengers-doomsday-popcorn-bucket-prices-where-to-buy-doctor-doom-bucket/",
-        "https://www.fantasylandnews.com/2026/12/18/amc-shop-avengers-doomsday-dune-part-three-popcorn-buckets-online/"
-      ],
-      "design": "team icon hexagon",
-      "kids": false
+        "https://www.fantasylandnews.com/2026/12/18/amc-shop-avengers-doomsday-dune-part-three-popcorn-buckets-online/",
+        "https://amctheatresshop.com/collections/popcorn-buckets",
+        "https://www.fantasylandnews.com/2026/12/22/doomsday-dune-popcorn-buckets-regal-amc-marcus-sales-records/"
+      ]
     },
     {
       "existingId": "regal-avengers-doomsday-doom-s-throne-bucket",
       "movie": "Avengers: Doomsday",
       "name": "Doom's Throne Popcorn Container",
+      "design": "doom throne",
       "chain": "Regal",
       "availableDate": "2026-12-17",
       "dateNote": "select theaters starting Dec 17",
       "movieReleaseDate": "2026-12-18",
-      "price": "$82.95 online (Regal store, 130 oz, LED, limit 3; still in stock Dec 21); in-theater price not posted",
+      "price": "$82.95 online (Regal store, 130 oz, LED, limit 3; still listed for sale Dec 23); in-theater price not posted",
       "purchaseNotes": "Select theaters with a large popcorn, while supplies last; Regal exclusive; in stock online Dec 19",
       "description": "Doom seated on a throne atop a glowing green base.",
+      "kids": false,
       "imageUrl": "https://www.fantasylandnews.com/wp-content/uploads/2026/10/doom-throne-1352x900.webp",
       "sources": [
         "https://www.comicbasics.com/?p=200163",
@@ -107,22 +115,24 @@
         "https://www.fantasylandnews.com/2026/12/04/avengers-doomsday-merchandise-lego-toys-popcorn-buckets/",
         "https://www.fantasylandnews.com/2026/12/14/avengers-doomsday-popcorn-bucket-prices-where-to-buy-doctor-doom-bucket/",
         "https://www.fantasylandnews.com/2026/12/19/regal-avengers-doomsday-popcorn-buckets-online-doom-throne-sentinel/",
-        "https://store.regmovies.com/products/avengers-doomsday-dr-doom-throne-popcorn-container"
-      ],
-      "design": "doom throne",
-      "kids": false
+        "https://store.regmovies.com/products/avengers-doomsday-dr-doom-throne-popcorn-container",
+        "https://store.regmovies.com/collections/popcorn-buckets",
+        "https://www.fantasylandnews.com/2026/12/22/doomsday-dune-popcorn-buckets-regal-amc-marcus-sales-records/"
+      ]
     },
     {
       "existingId": "regal-avengers-doomsday-doctor-doom-statue",
       "movie": "Avengers: Doomsday",
       "name": "Doctor Doom Statue",
+      "design": "doctor doom statue",
       "chain": "Regal",
       "availableDate": "2026-12-17",
       "dateNote": "select theaters starting Thursday Dec 17 (Fantasy Land News, Dec 14)",
       "movieReleaseDate": "2026-12-18",
-      "price": "$87.95 online (Regal store, 130 oz, LED, limit 3; still in stock Dec 21); in-theater price not posted",
+      "price": "$87.95 online (Regal store, 130 oz, LED, limit 3; still listed for sale Dec 23); in-theater price not posted",
       "purchaseNotes": "Comes with large popcorn",
       "description": "Waist-up Doom with arms crossed; popcorn goes in through the back.",
+      "kids": false,
       "imageUrl": "https://store.regmovies.com/cdn/shop/files/DMCHST135.1524_1500x.jpg",
       "sources": [
         "https://hauntedattractionnetwork.com/dune-avengers-doomsday-popcorn-buckets/",
@@ -135,15 +145,16 @@
         "https://store.regmovies.com/products/avengers-doomsday-popcorn-bucket-dr-doom-bust-with-led",
         "https://www.fantasylandnews.com/2026/12/14/avengers-doomsday-popcorn-bucket-prices-where-to-buy-doctor-doom-bucket/",
         "https://cinemasnackprices.com/movie-theater-popcorn-buckets/",
-        "https://www.fantasylandnews.com/2026/12/19/regal-avengers-doomsday-popcorn-buckets-online-doom-throne-sentinel/"
-      ],
-      "design": "doctor doom statue",
-      "kids": false
+        "https://www.fantasylandnews.com/2026/12/19/regal-avengers-doomsday-popcorn-buckets-online-doom-throne-sentinel/",
+        "https://store.regmovies.com/collections/popcorn-buckets",
+        "https://www.fantasylandnews.com/2026/12/22/doomsday-dune-popcorn-buckets-regal-amc-marcus-sales-records/"
+      ]
     },
     {
       "existingId": "regal-avengers-doomsday-collectible-combo-and-premium-collectible-combo",
       "movie": "Avengers: Doomsday",
       "name": "Collectible Combo and Premium Collectible Combo",
+      "design": "avengers collectible combo",
       "chain": "Regal",
       "availableDate": "2026-12-17",
       "dateNote": "Doomsday collectibles at select Regal theaters from Dec 17 (Fantasy Land News, Dec 14)",
@@ -151,6 +162,7 @@
       "price": null,
       "purchaseNotes": "Both filled with popcorn and soda",
       "description": "Premium: stone-look tin with Avengers logo plus cup topped with tiny Doom on throne. Standard: tin and cup printed with heroes.",
+      "kids": false,
       "imageUrl": "https://www.fantasylandnews.com/wp-content/uploads/2026/10/866725609_1422305286152634_3896925503307110699_n.jpg",
       "sources": [
         "https://www.fantasylandnews.com/movie-theater-popcorn-buckets/",
@@ -159,21 +171,21 @@
         "https://www.fantasylandnews.com/2026/12/04/avengers-doomsday-merchandise-lego-toys-popcorn-buckets/",
         "https://hauntedattractionnetwork.com/dune-avengers-doomsday-popcorn-buckets/",
         "https://www.fantasylandnews.com/2026/12/14/avengers-doomsday-popcorn-bucket-prices-where-to-buy-doctor-doom-bucket/"
-      ],
-      "design": "avengers collectible combo",
-      "kids": false
+      ]
     },
     {
       "existingId": "amc-dune-part-three-sandworm-popcorn-bucket",
       "movie": "Dune: Part Three",
       "name": "Double sandworm bucket",
+      "design": "double sandworm",
       "chain": "AMC",
       "availableDate": "2026-12-17",
       "dateNote": "with Thursday previews",
       "movieReleaseDate": "2026-12-18",
-      "price": "$39.95 online (AMC shop, 170 oz tin; sold out online as of Dec 21); in-theater price not posted",
+      "price": "$39.95 online (AMC shop, 170 oz tin; sold out online as of Dec 23); in-theater price not posted",
       "purchaseNotes": "Includes popcorn (gourmet extra)",
       "description": "Cream tub showing Fremen walking the dunes, with two open-mouthed sandworms rising from the lid.",
+      "kids": false,
       "imageUrl": "https://amctheatresshop.com/cdn/shop/files/white-4.3.1.21263_PO6269A_-1_533x.jpg",
       "sources": [
         "https://attractionsmagazine.com/dune-part-three-popcorn-bucketsk-collectibles/",
@@ -187,22 +199,23 @@
         "https://www.yahoo.com/entertainment/movies/articles/see-exclusive-dune-popcorn-buckets-120056840.html",
         "https://cinemasnackprices.com/movie-theater-popcorn-buckets/",
         "https://www.fantasylandnews.com/2026/12/18/amc-shop-avengers-doomsday-dune-part-three-popcorn-buckets-online/",
-        "https://www.justjared.com/2026/12/17/dune-part-three-popcorn-buckets-collectibles-prices-where-to-buy/"
-      ],
-      "design": "double sandworm",
-      "kids": false
+        "https://www.justjared.com/2026/12/17/dune-part-three-popcorn-buckets-collectibles-prices-where-to-buy/",
+        "https://amctheatresshop.com/collections/popcorn-buckets"
+      ]
     },
     {
       "existingId": "amc-dune-part-three-sandworm-thumper-container",
       "movie": "Dune: Part Three",
       "name": "Sandworm \"thumper\" container",
+      "design": "sandworm thumper",
       "chain": "AMC",
       "availableDate": "2026-12-17",
       "dateNote": "in theaters only from Dec 17 (Haunted Attraction Network, updated Dec 13)",
       "movieReleaseDate": "2026-12-18",
-      "price": "$41.95 online (AMC shop, 130 oz tin; sold out online as of Dec 21); in-theater price not posted",
+      "price": "$41.95 online (AMC shop, 130 oz tin; sold out online as of Dec 23); in-theater price not posted",
       "purchaseNotes": null,
       "description": "Sandworm rising from the lid, with a thumper on the side that \"really thumps.\"",
+      "kids": false,
       "imageUrl": "https://amctheatresshop.com/cdn/shop/files/Sandwormpopcornbucketwiththumperlid-AMC_CINEPLEX1_533x.jpg",
       "sources": [
         "https://www.fantasylandnews.com/2026/10/29/dune-part-three-popcorn-buckets-revealed-copper-sandworm-double-sandworm-and-thumper-cup/",
@@ -215,22 +228,23 @@
         "https://www.yahoo.com/entertainment/movies/articles/see-exclusive-dune-popcorn-buckets-120056840.html",
         "https://cinemasnackprices.com/movie-theater-popcorn-buckets/",
         "https://www.fantasylandnews.com/2026/12/18/amc-shop-avengers-doomsday-dune-part-three-popcorn-buckets-online/",
-        "https://www.justjared.com/2026/12/17/dune-part-three-popcorn-buckets-collectibles-prices-where-to-buy/"
-      ],
-      "kids": false,
-      "design": "sandworm thumper"
+        "https://www.justjared.com/2026/12/17/dune-part-three-popcorn-buckets-collectibles-prices-where-to-buy/",
+        "https://amctheatresshop.com/collections/popcorn-buckets"
+      ]
     },
     {
       "existingId": "regal-dune-part-three-spacing-guild-navigator-bucket",
       "movie": "Dune: Part Three",
       "name": "Spacing Guild Navigator Popcorn Bucket",
+      "design": "navigator vessel",
       "chain": "Regal",
       "availableDate": null,
-      "dateNote": "December 2026; theater start date still not announced as of Dec 21 (Regal store has it in stock online; Just Jared, Dec 17, and Fantasy Land News guide give no Regal theater date)",
+      "dateNote": "December 2026; no theater start date published as of Dec 23 (Regal store sells it online; Fantasy Land News, Dec 22, calls it the best seller of Regal's Dune lineup over Dec 17-20)",
       "movieReleaseDate": "2026-12-18",
-      "price": "$42.95 online (Regal store, 105 oz, light-up, limit 3; in stock Dec 21); in-theater price not posted",
+      "price": "$42.95 online (Regal store, 105 oz, light-up, limit 3; still listed for sale Dec 23); in-theater price not posted",
       "purchaseNotes": "Comes with large popcorn",
       "description": "Tall bronze/copper ridged vessel with a red oval near the top and a small side door for popcorn.",
+      "kids": false,
       "imageUrl": "https://store.regmovies.com/cdn/shop/files/DUNE_REGAL7.1793396342586_1500x.jpg",
       "sources": [
         "https://attractionsmagazine.com/dune-part-three-popcorn-bucketsk-collectibles/",
@@ -244,22 +258,24 @@
         "https://www.yahoo.com/entertainment/movies/articles/see-exclusive-dune-popcorn-buckets-120056840.html",
         "https://store.regmovies.com/products/dune-part-three-popcorn-bucket-spacing-guild-navigator",
         "https://cinemasnackprices.com/movie-theater-popcorn-buckets/",
-        "https://www.justjared.com/2026/12/17/dune-part-three-popcorn-buckets-collectibles-prices-where-to-buy/"
-      ],
-      "design": "navigator vessel",
-      "kids": false
+        "https://www.justjared.com/2026/12/17/dune-part-three-popcorn-buckets-collectibles-prices-where-to-buy/",
+        "https://store.regmovies.com/collections/popcorn-buckets",
+        "https://www.fantasylandnews.com/2026/12/22/doomsday-dune-popcorn-buckets-regal-amc-marcus-sales-records/"
+      ]
     },
     {
       "existingId": "regal-dune-part-three-dune-collectible-combo-bucket",
       "movie": "Dune: Part Three",
       "name": "Dune Collectible Combo bucket",
+      "design": "dune collectible combo",
       "chain": "Regal",
       "availableDate": null,
-      "dateNote": "December 2026; exact date still not announced as of Dec 21",
+      "dateNote": "December 2026; exact date still not announced as of Dec 23",
       "movieReleaseDate": "2026-12-18",
       "price": null,
       "purchaseNotes": "Filled with popcorn and soda, select theaters",
       "description": "Popcorn tub and cup with desert art.",
+      "kids": false,
       "imageUrl": "https://hauntedattractionnetwork.com/wp-content/uploads/regal-x-hvztycox0aaj-t-.jpg",
       "sources": [
         "https://hauntedattractionnetwork.com/dune-avengers-doomsday-popcorn-buckets/",
@@ -267,9 +283,7 @@
         "https://www.enstarz.com/articles/246375/20261101/dune-part-three-popcorn-buckets-amc-regal-cinemark.htm",
         "https://nerdsnack.com/avengers-doomsday-dune-3-popcorn-buckets/",
         "https://www.yahoo.com/entertainment/movies/articles/see-exclusive-dune-popcorn-buckets-120056840.html"
-      ],
-      "design": "dune collectible combo",
-      "kids": false
+      ]
     },
     {
       "existingId": "regal-werwulf-werwulf-popcorn-bucket-werewolf-paw",
@@ -280,7 +294,7 @@
       "availableDate": "2026-12-18",
       "dateNote": "select Regal theaters starting Dec 18, a week before the Dec 25 opening",
       "movieReleaseDate": "2026-12-25",
-      "price": "$54.99 online (Regal store; not purchasable online as of Dec 21); in-theater price not posted",
+      "price": "$62.95 online (Regal store, limit 3; in stock Dec 23; was listed at $54.99 before it went on sale online); in-theater price not posted",
       "purchaseNotes": "Comes with large popcorn, select theaters, while supplies last",
       "description": "Severed werewolf paw with shaggy black fur, five splayed bloodied claws; sits claws-down with popcorn in the wrist opening (Alamo lists 53 oz, 9 x 14 in).",
       "kids": false,
@@ -324,7 +338,7 @@
       "availableDate": "2026-12-18",
       "dateNote": "as early as Dec 18 at select theaters, a week before the Dec 25 opening",
       "movieReleaseDate": "2026-12-25",
-      "price": "$52.99 online (Regal store; not purchasable online as of Dec 21); in-theater price not posted",
+      "price": "$52.99 online (Regal store; still marked coming soon Dec 23); in-theater price not posted",
       "purchaseNotes": "Comes with large popcorn, animal game pieces and a Regal-exclusive orange game piece; select theaters, while supplies last",
       "description": "Tin styled like the Jumanji game box (explorer, elephant, rhino and monkey on the lid) that opens into a playable game board with a green Jumanji gem in the center.",
       "kids": false,
@@ -336,7 +350,8 @@
         "https://hauntedattractionnetwork.com/christmas-popcorn-buckets/",
         "https://cinemasnackprices.com/movie-theater-popcorn-buckets/",
         "https://store.regmovies.com/products/jumanji-open-world-board-game-popcorn-bucket",
-        "https://attractionsmagazine.com/where-to-get-jumanji-popcorn-bucket-board-game/"
+        "https://attractionsmagazine.com/where-to-get-jumanji-popcorn-bucket-board-game/",
+        "https://store.regmovies.com/collections/popcorn-buckets"
       ]
     },
     {
@@ -348,7 +363,7 @@
       "availableDate": "2026-12-18",
       "dateNote": "as early as Dec 18 at select theaters",
       "movieReleaseDate": "2026-12-25",
-      "price": "$49.95 online (Regal store, light-up; not purchasable online as of Dec 21); in-theater price not posted",
+      "price": "$49.95 online (Regal store, light-up; still marked coming soon Dec 23); in-theater price not posted",
       "purchaseNotes": "Regal exclusive; comes with large popcorn; select theaters, while supplies last",
       "description": "Black tube TV with the four heroes in 8-bit style on a light-up screen and a Jumanji tape in the VCR slot; popcorn goes in the back.",
       "kids": false,
@@ -357,7 +372,8 @@
         "https://www.fantasylandnews.com/2026/11/30/jumanji-open-world-popcorn-buckets-regal-amc-cinemark/",
         "https://hauntedattractionnetwork.com/jumanji-popcorn-bucket/",
         "https://letsscream.com/jumanji-open-world-popcorn-bucket-tin-regal-collectibles/",
-        "https://store.regmovies.com/products/jumanji-open-world-light-up-tv-popcorn-bucket"
+        "https://store.regmovies.com/products/jumanji-open-world-light-up-tv-popcorn-bucket",
+        "https://store.regmovies.com/collections/popcorn-buckets"
       ]
     },
     {
@@ -387,10 +403,10 @@
       "design": "board game tin",
       "chain": "AMC",
       "availableDate": "2026-12-24",
-      "dateNote": "in theaters only starting Thursday Dec 24 (Haunted Attraction Network Nov 30; Attractions Magazine Dec 13: \"Available Dec. 24 at participating theaters\")",
+      "dateNote": "in theaters starting Thursday Dec 24 (Haunted Attraction Network, updated Dec 20; Attractions Magazine Dec 13)",
       "movieReleaseDate": "2026-12-25",
-      "price": null,
-      "purchaseNotes": "Includes popcorn (gourmet excluded, no Stubs upgrades); in theaters only, while supplies last",
+      "price": "$39.99 online (AMC shop, 280 oz, limit 3; sold out online as of Dec 23); in-theater price not posted",
+      "purchaseNotes": "At AMC theaters while supplies last; also listed on the AMC Theatres Shop (sold out as of Dec 23)",
       "description": "Tin styled like the Jumanji game box (explorer, elephant, rhino and monkey on the lid) that opens into a playable game board with a green Jumanji gem in the center. AMC's version has magnetic game pieces.",
       "kids": false,
       "imageUrl": "https://hauntedattractionnetwork.com/wp-content/uploads/jumanji-open-world-board-game-tin-amc-2400.jpg",
@@ -398,7 +414,9 @@
         "https://hauntedattractionnetwork.com/jumanji-popcorn-bucket/",
         "https://www.fantasylandnews.com/2026/11/30/jumanji-open-world-popcorn-buckets-regal-amc-cinemark/",
         "https://hauntedattractionnetwork.com/christmas-popcorn-buckets/",
-        "https://attractionsmagazine.com/where-to-get-jumanji-popcorn-bucket-board-game/"
+        "https://attractionsmagazine.com/where-to-get-jumanji-popcorn-bucket-board-game/",
+        "https://amctheatresshop.com/products/jumanji-open-world-board-game-tin-with-magnetic-game-pieces",
+        "https://amctheatresshop.com/collections/popcorn-buckets"
       ]
     },
     {
@@ -414,7 +432,7 @@
       "purchaseNotes": "Comes with a large popcorn; select theaters, while supplies last; tied to Regal holiday-classics (HS26) screenings of Elf (Nov 27, 29; Dec 5, 6, 23)",
       "description": "Giant white mug printed \"World's Best Cup of Coffee\" used as a popcorn container.",
       "kids": false,
-      "imageUrl": null,
+      "imageUrl": "https://hauntedattractionnetwork.com/wp-content/uploads/disneyland-holiday-train-popcorn-bucket-2026.jpg",
       "sources": [
         "https://hauntedattractionnetwork.com/christmas-popcorn-buckets/",
         "https://www.regmovies.com/promotions/holiday-offers",
@@ -428,10 +446,10 @@
       "design": "tnt crate",
       "chain": "AMC",
       "availableDate": "2026-12-23",
-      "dateNote": "in theaters only from opening day Dec 23 (Haunted Attraction Network, Dec 4, updated Dec 20); AMC has not posted a price",
+      "dateNote": "UNCERTAIN: AMC's collectibles start Dec 23, but the TNT crate is missing from the picture on AMC's movie page as of Dec 22 with no explanation (Haunted Attraction Network); Attractions Magazine (updated Dec 22) still lists it for Dec 23. Call your AMC first",
       "movieReleaseDate": "2026-12-23",
       "price": null,
-      "purchaseNotes": "In theaters only, while supplies last; includes popcorn (gourmet excluded)",
+      "purchaseNotes": "May no longer be offered; check with your AMC before going. In theaters only, while supplies last",
       "description": "Wooden-look crate stenciled \"TNT\" on the side; AMC graphic shows it full of popcorn with a Red plush on top.",
       "kids": false,
       "imageUrl": "https://hauntedattractionnetwork.com/wp-content/uploads/angry-birds-movie-3-popcorn-bucket-amc-concession-collectibles.jpg",
@@ -489,17 +507,18 @@
       "design": "black-and-white full-body godzilla",
       "chain": "AMC",
       "availableDate": null,
-      "dateNote": "online pre-order on AMC Theatres Shop (seen Dec 15; Cinema Snack Prices Dec 12 lists it as pre-order), pre-orders end 9am Dec 21; delivery starts Mar 30, 2027; no in-theater sale announced; pre-order window was set to close 9am Dec 21 (store listing still shown as available Dec 21)",
+      "dateNote": "online pre-order only, closed Dec 21 and shown as sold out Dec 23; delivery starts Mar 30, 2027; no in-theater sale announced",
       "movieReleaseDate": "2026-12-11",
-      "price": "$99.99 online pre-order (AMC shop, limit 3, final sale)",
-      "purchaseNotes": "Online pre-order only; ships from Mar 30, 2027; excluded from Stubs points and discounts",
+      "price": "$99.99 online pre-order (AMC shop, limit 3, final sale; now sold out)",
+      "purchaseNotes": "Pre-orders closed; sold out on the AMC Theatres Shop",
       "description": "Limited-edition black-and-white version of the full-body Godzilla bucket, 85 oz, 21.7 x 15.8 x 19.7 in, needs assembly.",
       "kids": false,
       "imageUrl": "https://amctheatresshop.com/cdn/shop/files/GodzillaBW_1.1796702104830_1500x.jpg",
       "sources": [
         "https://amctheatresshop.com/products/godzilla-minus-zero-popcorn-bucket-monster-figurine",
         "https://www.fantasylandnews.com/2026/12/10/godzilla-minus-zero-minus-color-black-and-white-popcorn-bucket/",
-        "https://cinemasnackprices.com/movie-theater-popcorn-buckets/"
+        "https://cinemasnackprices.com/movie-theater-popcorn-buckets/",
+        "https://amctheatresshop.com/collections/popcorn-buckets"
       ]
     },
     {
@@ -509,15 +528,82 @@
       "design": "black-and-white full-body godzilla",
       "chain": "Regal",
       "availableDate": null,
-      "dateNote": "online pre-order on the Regal Theatres Store (seen Dec 19); start date not stated; pre-order ends 9am Dec 21; delivery starts Mar 30, 2027; no in-theater sale announced; pre-order window was set to close 9am Dec 21 (store listing still shown as available Dec 21)",
+      "dateNote": "online pre-order only, closed Dec 21 and shown as sold out Dec 23; delivery starts Mar 30, 2027; no in-theater sale announced",
       "movieReleaseDate": "2026-12-11",
-      "price": "$99.99 online pre-order (Regal store, limit 3, final sale)",
-      "purchaseNotes": "Online-only pre-order; excluded from promotional discounts; ships to US only",
+      "price": "$99.99 online pre-order (Regal store, limit 3, final sale; now sold out)",
+      "purchaseNotes": "Pre-orders closed; sold out on the Regal Theatres Store",
       "description": "Limited-edition black-and-white full-body Godzilla bucket, 85 oz, 21.7 x 15.8 x 19.7 in, needs assembly.",
       "kids": false,
       "imageUrl": "https://store.regmovies.com/cdn/shop/files/GodzillaBW_1.1796702104830_533x.jpg",
       "sources": [
         "https://store.regmovies.com/products/godzilla-minus-zero-popcorn-bucket-monster-figurine",
+        "https://store.regmovies.com/collections/popcorn-buckets"
+      ]
+    },
+    {
+      "existingId": "amc-i-play-rocky-boxing-glove-bucket",
+      "movie": "I Play Rocky",
+      "name": "Boxing glove bucket",
+      "design": "boxing glove",
+      "chain": "AMC",
+      "availableDate": "2026-11-05",
+      "dateNote": "sold at AMC since Nov 5 while supplies last (Haunted Attraction Network, updated Nov 10)",
+      "movieReleaseDate": "2026-11-06",
+      "price": "$34.95 online (AMC shop; sold out online as of Dec 23); in-theater price not posted",
+      "purchaseNotes": "Comes with popcorn, in theaters, while supplies last",
+      "description": "Red boxing glove with \"I Play Rocky\" on the white cuff.",
+      "kids": false,
+      "imageUrl": "https://hauntedattractionnetwork.com/wp-content/uploads/amc-i-play-rocky-glove.jpg",
+      "sources": [
+        "https://hauntedattractionnetwork.com/rocky-popcorn-bucket/",
+        "https://swandrivein.com/product/i-play-rocky-glove-popcorn-bucket/",
+        "https://movieweb.com/rocky-50th-anniversary-popcorn-bucket/",
+        "https://amctheatresshop.com/collections/popcorn-buckets"
+      ]
+    },
+    {
+      "existingId": "amc-the-hunger-games-sunrise-on-the-reaping-flint-striker-tin",
+      "movie": "The Hunger Games: Sunrise on the Reaping",
+      "name": "Flint Striker Tin",
+      "design": "flint striker tin",
+      "chain": "AMC",
+      "availableDate": "2026-11-19",
+      "dateNote": "in theaters Nov 19 (Thursday previews) per NorthJersey.com/Yahoo; AMC had not posted it on its own site as of mid-Nov",
+      "movieReleaseDate": "2026-11-20",
+      "price": "$41.95 online (AMC shop; sold out online as of Dec 23); in-theater price not posted",
+      "purchaseNotes": "Comes with popcorn (gourmet not included)",
+      "description": "Popcorn tin with a shiny purple-and-gold snake and bird wrapped around the front.",
+      "kids": false,
+      "imageUrl": "https://www.fantasylandnews.com/wp-content/uploads/2026/10/Hunger-Games-Sunrise-on-the-Reaping-Popcorn-Buckets.jpg",
+      "sources": [
+        "https://www.fantasylandnews.com/2026/10/28/hunger-games-sunrise-on-the-reaping-popcorn-buckets/",
+        "https://hauntedattractionnetwork.com/hunger-games-popcorn-bucket/",
+        "https://www.yahoo.com/entertainment/movies/articles/amc-regal-cinemark-just-revealed-203004440.html",
+        "https://www.fantasylandnews.com/movie-theater-popcorn-buckets/",
+        "https://news.ssbcrack.com/the-hunger-games-sunrise-on-the-reaping-merchandise-competition-heats-up-at-theaters/",
+        "https://shopping.yahoo.com/gift-ideas/articles/sunrise-reaping-merch-where-book-161315919.html",
+        "https://amctheatresshop.com/collections/popcorn-buckets"
+      ]
+    },
+    {
+      "existingId": "regal-the-hunger-games-sunrise-on-the-reaping-book-shaped-collectible-tin",
+      "movie": "The Hunger Games: Sunrise on the Reaping",
+      "name": "Book Tin",
+      "design": "book tin",
+      "chain": "Regal",
+      "availableDate": "2026-11-18",
+      "dateNote": "select theaters starting Nov 18",
+      "movieReleaseDate": "2026-11-20",
+      "price": "$22.95 online (Regal store; sold out online as of Dec 23); in-theater price not posted",
+      "purchaseNotes": "Comes with large popcorn, select theaters, while supplies last",
+      "description": "Pink tin shaped like a hardcover book with the title on the cover and a bird and snake among flowers.",
+      "kids": false,
+      "imageUrl": "https://hauntedattractionnetwork.com/wp-content/uploads/regal-slide2-book-tin.jpg",
+      "sources": [
+        "https://hauntedattractionnetwork.com/hunger-games-popcorn-bucket/",
+        "https://attractionsmagazine.com/regal-hunger-games-reaping-book-tin-movie-theater-collection/",
+        "https://www.fantasylandnews.com/2026/10/28/hunger-games-sunrise-on-the-reaping-popcorn-buckets/",
+        "https://shopping.yahoo.com/gift-ideas/articles/sunrise-reaping-merch-where-book-161315919.html",
         "https://store.regmovies.com/collections/popcorn-buckets"
       ]
     }
