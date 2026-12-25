@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T12:41:27.835Z",
+  "updatedAt": "2026-12-25T12:41:17.973Z",
   "buckets": [
     {
       "id": "amc-godzilla-minus-zero-exclusive-mystery-tin",
@@ -80,7 +80,7 @@
       "availableDate": "2026-11-05",
       "dateNote": "sold at AMC since Nov 5 while supplies last (Haunted Attraction Network, updated Nov 10)",
       "movieReleaseDate": "2026-11-06",
-      "price": "$34.95 online (AMC shop; sold out online as of Dec 23); in-theater price not posted",
+      "price": "$34.95 online (AMC shop; sold out online as of Dec 25); in-theater price not posted",
       "purchaseNotes": "Comes with popcorn, in theaters, while supplies last",
       "description": "Red boxing glove with \"I Play Rocky\" on the white cuff.",
       "imageUrl": "https://hauntedattractionnetwork.com/wp-content/uploads/amc-i-play-rocky-glove.jpg",
@@ -92,7 +92,7 @@
       ],
       "image": "images/amc-i-play-rocky-boxing-glove-bucket.jpg",
       "firstSeen": "2026-11-11T22:39:11.949Z",
-      "lastSeen": "2026-12-23T12:41:27.835Z",
+      "lastSeen": "2026-12-25T12:41:17.973Z",
       "design": "boxing glove",
       "kids": false
     },
@@ -261,7 +261,7 @@
       "availableDate": "2026-11-18",
       "dateNote": "select theaters starting Nov 18",
       "movieReleaseDate": "2026-11-20",
-      "price": "$22.95 online (Regal store; sold out online as of Dec 23); in-theater price not posted",
+      "price": "$22.95 online (Regal store; sold out online as of Dec 25); in-theater price not posted",
       "purchaseNotes": "Comes with large popcorn, select theaters, while supplies last",
       "description": "Pink tin shaped like a hardcover book with the title on the cover and a bird and snake among flowers.",
       "imageUrl": "https://hauntedattractionnetwork.com/wp-content/uploads/regal-slide2-book-tin.jpg",
@@ -274,7 +274,7 @@
       ],
       "image": "images/regal-the-hunger-games-sunrise-on-the-reaping-book-shaped-collectible-tin.jpg",
       "firstSeen": "2026-11-11T21:23:20.282Z",
-      "lastSeen": "2026-12-23T12:41:27.835Z",
+      "lastSeen": "2026-12-25T12:41:17.973Z",
       "design": "book tin",
       "kids": false
     },
@@ -310,7 +310,7 @@
       "availableDate": "2026-11-19",
       "dateNote": "in theaters Nov 19 (Thursday previews) per NorthJersey.com/Yahoo; AMC had not posted it on its own site as of mid-Nov",
       "movieReleaseDate": "2026-11-20",
-      "price": "$41.95 online (AMC shop; sold out online as of Dec 23); in-theater price not posted",
+      "price": "$41.95 online (AMC shop; sold out online as of Dec 25); in-theater price not posted",
       "purchaseNotes": "Comes with popcorn (gourmet not included)",
       "description": "Popcorn tin with a shiny purple-and-gold snake and bird wrapped around the front.",
       "imageUrl": "https://www.fantasylandnews.com/wp-content/uploads/2026/10/Hunger-Games-Sunrise-on-the-Reaping-Popcorn-Buckets.jpg",
@@ -325,7 +325,7 @@
       ],
       "image": "images/amc-the-hunger-games-sunrise-on-the-reaping-flint-striker-tin.jpg",
       "firstSeen": "2026-11-11T22:39:11.949Z",
-      "lastSeen": "2026-12-23T12:41:27.835Z",
+      "lastSeen": "2026-12-25T12:41:17.973Z",
       "design": "flint striker tin",
       "kids": false
     },
@@ -460,7 +460,7 @@
       "design": "giant coffee mug",
       "chain": "Regal",
       "availableDate": "2026-12-01",
-      "dateNote": "at select Regal theaters as of Dec 1 per Haunted Attraction Network (updated Dec 10); Regal itself has not posted a start date",
+      "dateNote": "at select Regal theaters as of Dec 1 per Haunted Attraction Network (updated Dec 23); Regal itself has not posted a start date",
       "movieReleaseDate": "2026-11-27",
       "price": null,
       "purchaseNotes": "Comes with a large popcorn; select theaters, while supplies last; tied to Regal holiday-classics (HS26) screenings of Elf (Nov 27, 29; Dec 5, 6, 23)",
@@ -474,7 +474,7 @@
       ],
       "image": "images/regal-elf-giant-popcorn-mug.jpg",
       "firstSeen": "2026-12-03T12:42:17.854Z",
-      "lastSeen": "2026-12-23T12:41:27.835Z"
+      "lastSeen": "2026-12-25T12:41:17.973Z"
     },
     {
       "id": "amc-avengers-doomsday-avengers-doomsday-collectible-bucket",
@@ -484,7 +484,7 @@
       "availableDate": "2026-12-17",
       "dateNote": "in theaters from Thursday Dec 17 with previews",
       "movieReleaseDate": "2026-12-18",
-      "price": "$84.99 in theaters (AMC Disney Springs, Dec 17); $84.95 online (AMC shop, 130 oz, light-up, limit 3; sold out online as of Dec 23)",
+      "price": "$84.99 in theaters (AMC Disney Springs, Dec 17); $84.95 online (AMC shop, 130 oz, light-up, limit 3; sold out online as of Dec 25)",
       "purchaseNotes": "In theaters only, while supplies last; includes popcorn (gourmet excluded); comicbasics says an LED version lights up",
       "description": "Waist-up Doom with arms crossed and glowing green eyes.",
       "imageUrl": "https://amctheatresshop.com/cdn/shop/files/DMCHST135.1524_1_1500x.jpg",
@@ -507,7 +507,7 @@
       ],
       "image": "images/amc-avengers-doomsday-avengers-doomsday-collectible-bucket.jpg",
       "firstSeen": "2026-11-11T21:23:20.282Z",
-      "lastSeen": "2026-12-23T12:41:27.835Z",
+      "lastSeen": "2026-12-25T12:41:17.973Z",
       "design": "doctor doom statue",
       "kids": false
     },
@@ -519,7 +519,7 @@
       "availableDate": "2026-12-17",
       "dateNote": "in theaters only from Thursday Dec 17 (Haunted Attraction Network, updated Dec 13)",
       "movieReleaseDate": "2026-12-18",
-      "price": "$64.99 in theaters (AMC Disney Springs) and online (AMC shop, 270 oz, LED; sold out online as of Dec 23)",
+      "price": "$64.99 in theaters (AMC Disney Springs) and online (AMC shop, 270 oz, LED; sold out online as of Dec 25)",
       "purchaseNotes": "Includes popcorn; AMC exclusive; sold out at many AMC theaters on Dec 17 (Fantasy Land News, Dec 18)",
       "description": "Purple Sentinel robot head with green eyes.",
       "imageUrl": "https://hauntedattractionnetwork.com/wp-content/uploads/amc-doomsday-collectibles.jpg",
@@ -538,7 +538,7 @@
       ],
       "image": "images/amc-avengers-doomsday-sentinel-head.jpg",
       "firstSeen": "2026-11-11T22:39:11.949Z",
-      "lastSeen": "2026-12-23T12:41:27.835Z",
+      "lastSeen": "2026-12-25T12:41:17.973Z",
       "design": "sentinel head",
       "kids": false
     },
@@ -550,7 +550,7 @@
       "availableDate": "2026-12-17",
       "dateNote": "in theaters only from Thursday Dec 17 (Haunted Attraction Network, updated Dec 13)",
       "movieReleaseDate": "2026-12-18",
-      "price": "$34.99 in theaters; $34.95 each online (AMC shop, 130 oz, LED; all three sold out online as of Dec 23)",
+      "price": "$34.99 in theaters; $34.95 each online (AMC shop, 130 oz, LED; all three sold out online as of Dec 25)",
       "purchaseNotes": "Includes popcorn",
       "description": "Glowing hexagon in three designs (Avengers \"A\", X-Men \"X\", Fantastic Four).",
       "imageUrl": "https://hauntedattractionnetwork.com/wp-content/uploads/amc-doomsday-collectibles.jpg",
@@ -570,7 +570,7 @@
       ],
       "image": "images/amc-avengers-doomsday-team-icon-collectible.jpg",
       "firstSeen": "2026-11-11T22:39:11.949Z",
-      "lastSeen": "2026-12-23T12:41:27.835Z",
+      "lastSeen": "2026-12-25T12:41:17.973Z",
       "design": "team icon hexagon",
       "kids": false
     },
@@ -582,7 +582,7 @@
       "availableDate": "2026-12-17",
       "dateNote": "select theaters starting Dec 17",
       "movieReleaseDate": "2026-12-18",
-      "price": "$82.95 online (Regal store, 130 oz, LED, limit 3; still listed for sale Dec 23); in-theater price not posted",
+      "price": "$82.95 online (Regal store, 130 oz, LED, limit 3; still listed for sale Dec 25); in-theater price not posted",
       "purchaseNotes": "Select theaters with a large popcorn, while supplies last; Regal exclusive; in stock online Dec 19",
       "description": "Doom seated on a throne atop a glowing green base.",
       "imageUrl": "https://www.fantasylandnews.com/wp-content/uploads/2026/10/doom-throne-1352x900.webp",
@@ -604,7 +604,7 @@
       ],
       "image": "images/regal-avengers-doomsday-doom-s-throne-bucket.jpg",
       "firstSeen": "2026-11-11T21:23:20.282Z",
-      "lastSeen": "2026-12-23T12:41:27.835Z",
+      "lastSeen": "2026-12-25T12:41:17.973Z",
       "design": "doom throne",
       "kids": false
     },
@@ -616,7 +616,7 @@
       "availableDate": "2026-12-17",
       "dateNote": "select theaters starting Thursday Dec 17 (Fantasy Land News, Dec 14)",
       "movieReleaseDate": "2026-12-18",
-      "price": "$87.95 online (Regal store, 130 oz, LED, limit 3; still listed for sale Dec 23); in-theater price not posted",
+      "price": "$87.95 online (Regal store, 130 oz, LED, limit 3; still listed for sale Dec 25); in-theater price not posted",
       "purchaseNotes": "Comes with large popcorn",
       "description": "Waist-up Doom with arms crossed; popcorn goes in through the back.",
       "imageUrl": "https://store.regmovies.com/cdn/shop/files/DMCHST135.1524_1500x.jpg",
@@ -637,7 +637,7 @@
       ],
       "image": "images/regal-avengers-doomsday-doctor-doom-statue.jpg",
       "firstSeen": "2026-11-11T22:39:11.949Z",
-      "lastSeen": "2026-12-23T12:41:27.835Z",
+      "lastSeen": "2026-12-25T12:41:17.973Z",
       "design": "doctor doom statue",
       "kids": false
     },
@@ -663,7 +663,7 @@
       ],
       "image": "images/regal-avengers-doomsday-collectible-combo-and-premium-collectible-combo.jpg",
       "firstSeen": "2026-11-11T22:39:11.949Z",
-      "lastSeen": "2026-12-23T12:41:27.835Z",
+      "lastSeen": "2026-12-25T12:41:17.973Z",
       "design": "avengers collectible combo",
       "kids": false
     },
@@ -675,7 +675,7 @@
       "availableDate": "2026-12-17",
       "dateNote": "with Thursday previews",
       "movieReleaseDate": "2026-12-18",
-      "price": "$39.95 online (AMC shop, 170 oz tin; sold out online as of Dec 23); in-theater price not posted",
+      "price": "$39.95 online (AMC shop, 170 oz tin; sold out online as of Dec 25); in-theater price not posted",
       "purchaseNotes": "Includes popcorn (gourmet extra)",
       "description": "Cream tub showing Fremen walking the dunes, with two open-mouthed sandworms rising from the lid.",
       "imageUrl": "https://amctheatresshop.com/cdn/shop/files/white-4.3.1.21263_PO6269A_-1_533x.jpg",
@@ -696,7 +696,7 @@
       ],
       "image": "images/amc-dune-part-three-sandworm-popcorn-bucket.jpg",
       "firstSeen": "2026-11-11T21:23:20.282Z",
-      "lastSeen": "2026-12-23T12:41:27.835Z",
+      "lastSeen": "2026-12-25T12:41:17.973Z",
       "design": "double sandworm",
       "kids": false
     },
@@ -708,7 +708,7 @@
       "availableDate": "2026-12-17",
       "dateNote": "in theaters only from Dec 17 (Haunted Attraction Network, updated Dec 13)",
       "movieReleaseDate": "2026-12-18",
-      "price": "$41.95 online (AMC shop, 130 oz tin; sold out online as of Dec 23); in-theater price not posted",
+      "price": "$41.95 online (AMC shop, 130 oz tin; sold out online as of Dec 25); in-theater price not posted",
       "purchaseNotes": null,
       "description": "Sandworm rising from the lid, with a thumper on the side that \"really thumps.\"",
       "imageUrl": "https://amctheatresshop.com/cdn/shop/files/Sandwormpopcornbucketwiththumperlid-AMC_CINEPLEX1_533x.jpg",
@@ -728,7 +728,7 @@
       ],
       "image": "images/amc-dune-part-three-sandworm-thumper-container.jpg",
       "firstSeen": "2026-11-11T22:39:11.949Z",
-      "lastSeen": "2026-12-23T12:41:27.835Z",
+      "lastSeen": "2026-12-25T12:41:17.973Z",
       "kids": false,
       "design": "sandworm thumper"
     },
@@ -741,7 +741,7 @@
       "availableDate": "2026-12-18",
       "dateNote": "as early as Dec 18 at select theaters, a week before the Dec 25 opening",
       "movieReleaseDate": "2026-12-25",
-      "price": "$52.99 online (Regal store; still marked coming soon Dec 23); in-theater price not posted",
+      "price": "$58.99 online (Regal store, 280 oz, limit 3; in stock Dec 25; was listed at $52.99 before it went on sale online); in-theater price not posted",
       "purchaseNotes": "Comes with large popcorn, animal game pieces and a Regal-exclusive orange game piece; select theaters, while supplies last",
       "description": "Tin styled like the Jumanji game box (explorer, elephant, rhino and monkey on the lid) that opens into a playable game board with a green Jumanji gem in the center.",
       "kids": false,
@@ -758,7 +758,7 @@
       ],
       "image": "images/regal-jumanji-open-world-board-game-popcorn-tin.jpg",
       "firstSeen": "2026-12-01T12:41:29.978Z",
-      "lastSeen": "2026-12-23T12:41:27.835Z"
+      "lastSeen": "2026-12-25T12:41:17.973Z"
     },
     {
       "id": "regal-jumanji-open-world-retro-tv-popcorn-bucket",
@@ -769,7 +769,7 @@
       "availableDate": "2026-12-18",
       "dateNote": "as early as Dec 18 at select theaters",
       "movieReleaseDate": "2026-12-25",
-      "price": "$49.95 online (Regal store, light-up; still marked coming soon Dec 23); in-theater price not posted",
+      "price": "$54.99 online (Regal store, 145 oz, light-up, limit 3; in stock Dec 25; was listed at $49.95 before it went on sale online); in-theater price not posted",
       "purchaseNotes": "Regal exclusive; comes with large popcorn; select theaters, while supplies last",
       "description": "Black tube TV with the four heroes in 8-bit style on a light-up screen and a Jumanji tape in the VCR slot; popcorn goes in the back.",
       "kids": false,
@@ -783,7 +783,7 @@
       ],
       "image": "images/regal-jumanji-open-world-retro-tv-popcorn-bucket.jpg",
       "firstSeen": "2026-12-01T12:41:29.978Z",
-      "lastSeen": "2026-12-23T12:41:27.835Z"
+      "lastSeen": "2026-12-25T12:41:17.973Z"
     },
     {
       "id": "regal-jumanji-open-world-collectible-combo",
@@ -806,7 +806,7 @@
       ],
       "image": "images/regal-jumanji-open-world-collectible-combo.jpg",
       "firstSeen": "2026-12-01T12:41:29.978Z",
-      "lastSeen": "2026-12-23T12:41:27.835Z"
+      "lastSeen": "2026-12-25T12:41:17.973Z"
     },
     {
       "id": "regal-the-angry-birds-movie-3-collectible-combo-red-tin-with-slingshot-cup-toppe",
@@ -830,7 +830,7 @@
       ],
       "image": "images/regal-the-angry-birds-movie-3-collectible-combo-red-tin-with-slingshot-cup-toppe.jpg",
       "firstSeen": "2026-12-05T12:41:39.738Z",
-      "lastSeen": "2026-12-23T12:41:27.835Z"
+      "lastSeen": "2026-12-25T12:41:17.973Z"
     },
     {
       "id": "regal-the-angry-birds-movie-3-kids-collectible-combo-handled-bucket",
@@ -853,7 +853,7 @@
       ],
       "image": "images/regal-the-angry-birds-movie-3-kids-collectible-combo-handled-bucket.jpg",
       "firstSeen": "2026-12-05T12:41:39.738Z",
-      "lastSeen": "2026-12-23T12:41:27.835Z"
+      "lastSeen": "2026-12-25T12:41:17.973Z"
     },
     {
       "id": "regal-werwulf-werwulf-popcorn-bucket-werewolf-paw",
@@ -864,7 +864,7 @@
       "availableDate": "2026-12-18",
       "dateNote": "select Regal theaters starting Dec 18, a week before the Dec 25 opening",
       "movieReleaseDate": "2026-12-25",
-      "price": "$62.95 online (Regal store, limit 3; in stock Dec 23; was listed at $54.99 before it went on sale online); in-theater price not posted",
+      "price": "$62.95 online (Regal store, limit 3; in stock Dec 25; was listed at $54.99 before it went on sale online); in-theater price not posted",
       "purchaseNotes": "Comes with large popcorn, select theaters, while supplies last",
       "description": "Severed werewolf paw with shaggy black fur, five splayed bloodied claws; sits claws-down with popcorn in the wrist opening (Alamo lists 53 oz, 9 x 14 in).",
       "kids": false,
@@ -879,7 +879,7 @@
       ],
       "image": "images/regal-werwulf-werwulf-popcorn-bucket-werewolf-paw.jpg",
       "firstSeen": "2026-11-25T12:41:29.024Z",
-      "lastSeen": "2026-12-23T12:41:27.835Z"
+      "lastSeen": "2026-12-25T12:41:17.973Z"
     },
     {
       "id": "amc-the-angry-birds-movie-3-tnt-crate-popcorn-bucket",
@@ -888,7 +888,7 @@
       "design": "tnt crate",
       "chain": "AMC",
       "availableDate": "2026-12-23",
-      "dateNote": "UNCERTAIN: AMC's collectibles start Dec 23, but the TNT crate is missing from the picture on AMC's movie page as of Dec 22 with no explanation (Haunted Attraction Network); Attractions Magazine (updated Dec 22) still lists it for Dec 23. Call your AMC first",
+      "dateNote": "UNCERTAIN: AMC's collectibles started Dec 23, but the TNT crate is missing from the picture on AMC's movie page as of Dec 23 with no explanation (Haunted Attraction Network, updated Dec 23); Attractions Magazine (updated Dec 22) still lists it for Dec 23. Call your AMC first",
       "movieReleaseDate": "2026-12-23",
       "price": null,
       "purchaseNotes": "May no longer be offered; check with your AMC before going. In theaters only, while supplies last",
@@ -902,7 +902,7 @@
       ],
       "image": "images/amc-the-angry-birds-movie-3-tnt-crate-popcorn-bucket.jpg",
       "firstSeen": "2026-12-05T12:41:39.738Z",
-      "lastSeen": "2026-12-23T12:41:27.835Z"
+      "lastSeen": "2026-12-25T12:41:17.973Z"
     },
     {
       "id": "amc-jumanji-open-world-board-game-popcorn-collectible",
@@ -913,8 +913,8 @@
       "availableDate": "2026-12-24",
       "dateNote": "in theaters starting Thursday Dec 24 (Haunted Attraction Network, updated Dec 20; Attractions Magazine Dec 13)",
       "movieReleaseDate": "2026-12-25",
-      "price": "$39.99 online (AMC shop, 280 oz, limit 3; sold out online as of Dec 23); in-theater price not posted",
-      "purchaseNotes": "At AMC theaters while supplies last; also listed on the AMC Theatres Shop (sold out as of Dec 23)",
+      "price": "$39.99 online (AMC shop, 280 oz, limit 3; sold out online as of Dec 25); in-theater price not posted",
+      "purchaseNotes": "At AMC theaters while supplies last; also listed on the AMC Theatres Shop (sold out as of Dec 25)",
       "description": "Tin styled like the Jumanji game box (explorer, elephant, rhino and monkey on the lid) that opens into a playable game board with a green Jumanji gem in the center. AMC's version has magnetic game pieces.",
       "kids": false,
       "imageUrl": "https://hauntedattractionnetwork.com/wp-content/uploads/jumanji-open-world-board-game-tin-amc-2400.jpg",
@@ -928,7 +928,7 @@
       ],
       "image": "images/amc-jumanji-open-world-board-game-popcorn-collectible.jpg",
       "firstSeen": "2026-12-01T12:41:29.978Z",
-      "lastSeen": "2026-12-23T12:41:27.835Z"
+      "lastSeen": "2026-12-25T12:41:17.973Z"
     },
     {
       "id": "amc-werwulf-claw-collectible",
@@ -939,8 +939,8 @@
       "availableDate": "2026-12-24",
       "dateNote": "in theaters starting Thursday Dec 24 (Christmas Eve)",
       "movieReleaseDate": "2026-12-25",
-      "price": null,
-      "purchaseNotes": "Includes popcorn (gourmet excluded), in theaters only, while supplies last",
+      "price": "$59.99 online (AMC shop, 50 oz, limit 3; in stock Dec 25); in-theater price not posted",
+      "purchaseNotes": "Includes popcorn (gourmet excluded) in theaters, while supplies last; also sold on the AMC Theatres Shop since Dec 24",
       "description": "Severed werewolf paw with shaggy black fur, five splayed bloodied claws; sits claws-down with popcorn in the wrist opening (Alamo lists 53 oz, 9 x 14 in).",
       "kids": false,
       "imageUrl": "https://hauntedattractionnetwork.com/wp-content/uploads/werwulf-popcorn-bucket-claw.jpg",
@@ -948,11 +948,12 @@
         "https://hauntedattractionnetwork.com/werwulf-popcorn-bucket/",
         "https://attractionsmagazine.com/werwulf-popcorn-bucket-2026/",
         "https://www.comicbasics.com/werwulf-gets-a-bloody-claw-popcorn-bucket-ahead-of-its-christmas-release/",
-        "https://creepycatalog.com/robert-eggers-werwulf-gets-a-werewolf-paw-popcorn-bucket-before-its-christmas-day-release/"
+        "https://creepycatalog.com/robert-eggers-werwulf-gets-a-werewolf-paw-popcorn-bucket-before-its-christmas-day-release/",
+        "https://amctheatresshop.com/products/werwulf-collectible-popcorn-bucket-claw"
       ],
       "image": "images/amc-werwulf-claw-collectible.jpg",
       "firstSeen": "2026-11-25T12:41:29.024Z",
-      "lastSeen": "2026-12-23T12:41:27.835Z"
+      "lastSeen": "2026-12-25T12:41:17.973Z"
     },
     {
       "id": "regal-dune-part-three-spacing-guild-navigator-bucket",
@@ -960,9 +961,9 @@
       "name": "Spacing Guild Navigator Popcorn Bucket",
       "chain": "Regal",
       "availableDate": null,
-      "dateNote": "December 2026; no theater start date published as of Dec 23 (Regal store sells it online; Fantasy Land News, Dec 22, calls it the best seller of Regal's Dune lineup over Dec 17-20)",
+      "dateNote": "December 2026; no theater start date published as of Dec 25 (Regal store sells it online; Fantasy Land News, Dec 22, calls it the best seller of Regal's Dune lineup over Dec 17-20)",
       "movieReleaseDate": "2026-12-18",
-      "price": "$42.95 online (Regal store, 105 oz, light-up, limit 3; still listed for sale Dec 23); in-theater price not posted",
+      "price": "$42.95 online (Regal store, 105 oz, light-up, limit 3; still listed for sale Dec 25); in-theater price not posted",
       "purchaseNotes": "Comes with large popcorn",
       "description": "Tall bronze/copper ridged vessel with a red oval near the top and a small side door for popcorn.",
       "imageUrl": "https://store.regmovies.com/cdn/shop/files/DUNE_REGAL7.1793396342586_1500x.jpg",
@@ -984,7 +985,7 @@
       ],
       "image": "images/regal-dune-part-three-spacing-guild-navigator-bucket.png",
       "firstSeen": "2026-11-11T21:23:20.282Z",
-      "lastSeen": "2026-12-23T12:41:27.835Z",
+      "lastSeen": "2026-12-25T12:41:17.973Z",
       "design": "navigator vessel",
       "kids": false
     },
@@ -994,7 +995,7 @@
       "name": "Dune Collectible Combo bucket",
       "chain": "Regal",
       "availableDate": null,
-      "dateNote": "December 2026; exact date still not announced as of Dec 23",
+      "dateNote": "December 2026; exact date still not announced as of Dec 25",
       "movieReleaseDate": "2026-12-18",
       "price": null,
       "purchaseNotes": "Filled with popcorn and soda, select theaters",
@@ -1009,7 +1010,7 @@
       ],
       "image": "images/regal-dune-part-three-dune-collectible-combo-bucket.jpg",
       "firstSeen": "2026-11-11T22:39:11.949Z",
-      "lastSeen": "2026-12-23T12:41:27.835Z",
+      "lastSeen": "2026-12-25T12:41:17.973Z",
       "design": "dune collectible combo",
       "kids": false
     },
@@ -1044,7 +1045,7 @@
       "design": "black-and-white full-body godzilla",
       "chain": "AMC",
       "availableDate": null,
-      "dateNote": "online pre-order only, closed Dec 21 and shown as sold out Dec 23; delivery starts Mar 30, 2027; no in-theater sale announced",
+      "dateNote": "online pre-order only, closed Dec 21 and shown as sold out Dec 25; delivery starts Mar 30, 2027; no in-theater sale announced",
       "movieReleaseDate": "2026-12-11",
       "price": "$99.99 online pre-order (AMC shop, limit 3, final sale; now sold out)",
       "purchaseNotes": "Pre-orders closed; sold out on the AMC Theatres Shop",
@@ -1059,7 +1060,7 @@
       ],
       "image": "images/amc-godzilla-minus-zero-minus-color-minus-color-black-and-white-godzilla-figurin.jpg",
       "firstSeen": "2026-12-15T12:41:57.387Z",
-      "lastSeen": "2026-12-23T12:41:27.835Z"
+      "lastSeen": "2026-12-25T12:41:17.973Z"
     },
     {
       "id": "regal-godzilla-minus-zero-minus-color-godzilla-minus-zero-c-black-and-white-godz",
@@ -1068,7 +1069,7 @@
       "design": "black-and-white full-body godzilla",
       "chain": "Regal",
       "availableDate": null,
-      "dateNote": "online pre-order only, closed Dec 21 and shown as sold out Dec 23; delivery starts Mar 30, 2027; no in-theater sale announced",
+      "dateNote": "online pre-order only, closed Dec 21 and shown as sold out Dec 25; delivery starts Mar 30, 2027; no in-theater sale announced",
       "movieReleaseDate": "2026-12-11",
       "price": "$99.99 online pre-order (Regal store, limit 3, final sale; now sold out)",
       "purchaseNotes": "Pre-orders closed; sold out on the Regal Theatres Store",
@@ -1081,7 +1082,7 @@
       ],
       "image": "images/regal-godzilla-minus-zero-minus-color-godzilla-minus-zero-c-black-and-white-godz.jpg",
       "firstSeen": "2026-12-19T12:42:51.242Z",
-      "lastSeen": "2026-12-23T12:41:27.835Z"
+      "lastSeen": "2026-12-25T12:41:17.973Z"
     }
   ]
 }

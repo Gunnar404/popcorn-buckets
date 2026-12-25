@@ -7,7 +7,7 @@ X-WR-CALNAME:Popcorn Bucket Drops
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:amc-godzilla-minus-zero-exclusive-mystery-tin@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:🍿 AMC: Godzilla Minus Zero — Mystery Tin (Godzilla and Villai
@@ -32,7 +32,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:regal-godzilla-minus-zero-godzilla-popcorn-container-full-body@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:🍿 Regal: Godzilla Minus Zero — Godzilla Popcorn Container (fu
@@ -57,7 +57,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:regal-godzilla-minus-zero-swimming-godzilla-bucket-collectible-combo@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:🍿 Regal: Godzilla Minus Zero — Swimming Godzilla bucket (Coll
@@ -81,12 +81,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:amc-i-play-rocky-boxing-glove-bucket@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:🍿 AMC: I Play Rocky — Boxing glove bucket
 DESCRIPTION:Red boxing glove with "I Play Rocky" on the white cuff.\nPrice
- : $34.95 online (AMC shop\; sold out online as of Dec 23)\; in-theater pr
+ : $34.95 online (AMC shop\; sold out online as of Dec 25)\; in-theater pr
  ice not posted\nComes with popcorn\, in theaters\, while supplies last\ns
  old at AMC since Nov 5 while supplies last (Haunted Attraction Network\, 
  updated Nov 10)\nMovie opens 2026-11-06\nhttps://hauntedattractionnetwork
@@ -104,7 +104,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:regal-i-play-rocky-i-play-rocky-boxing-glove-popcorn-bucket@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:🍿 Regal: I Play Rocky — I Play Rocky Boxing Glove Popcorn Buc
@@ -128,7 +128,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:amc-the-cat-in-the-hat-top-hat-bucket@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:🍿 AMC: The Cat in the Hat — Top Hat bucket
@@ -151,7 +151,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:amc-the-cat-in-the-hat-fish-bowl-bucket@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:🍿 AMC: The Cat in the Hat — Fish Bowl bucket
@@ -174,7 +174,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:amc-the-cat-in-the-hat-thing-hair-bucket@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:🍿 AMC: The Cat in the Hat — Thing hair bucket
@@ -193,7 +193,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:regal-the-cat-in-the-hat-the-cat-s-hat-popcorn-bucket@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:🍿 Regal: The Cat in the Hat — The Cat's Hat Popcorn Bucket
@@ -213,7 +213,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:regal-the-cat-in-the-hat-fish-bowl-popcorn-bucket@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:🍿 Regal: The Cat in the Hat — Fish Bowl Popcorn Bucket
@@ -234,7 +234,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:regal-the-cat-in-the-hat-collectible-combo-popcorn-tin-and-topper-cup@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:🍿 Regal: The Cat in the Hat — Collectible Combo (popcorn tin 
@@ -255,13 +255,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:regal-the-hunger-games-sunrise-on-the-reaping-book-shaped-collectible-tin@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:🍿 Regal: The Hunger Games: Sunrise on the Reaping — Book Tin
 DESCRIPTION:Pink tin shaped like a hardcover book with the title on the co
  ver and a bird and snake among flowers.\nPrice: $22.95 online (Regal stor
- e\; sold out online as of Dec 23)\; in-theater price not posted\nComes wi
+ e\; sold out online as of Dec 25)\; in-theater price not posted\nComes wi
  th large popcorn\, select theaters\, while supplies last\nselect theaters
   starting Nov 18\nMovie opens 2026-11-20\nhttps://hauntedattractionnetwor
  k.com/hunger-games-popcorn-bucket/\nhttps://attractionsmagazine.com/regal
@@ -280,7 +280,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:regal-the-hunger-games-sunrise-on-the-reaping-collectible-combo-bucket@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:🍿 Regal: The Hunger Games: Sunrise on the Reaping — Collectib
@@ -303,14 +303,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:amc-the-hunger-games-sunrise-on-the-reaping-flint-striker-tin@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:🍿 AMC: The Hunger Games: Sunrise on the Reaping — Flint Strik
  er Tin
 DESCRIPTION:Popcorn tin with a shiny purple-and-gold snake and bird wrappe
  d around the front.\nPrice: $41.95 online (AMC shop\; sold out online as 
- of Dec 23)\; in-theater price not posted\nComes with popcorn (gourmet not
+ of Dec 25)\; in-theater price not posted\nComes with popcorn (gourmet not
   included)\nin theaters Nov 19 (Thursday previews) per NorthJersey.com/Ya
  hoo\; AMC had not posted it on its own site as of mid-Nov\nMovie opens 20
  26-11-20\nhttps://www.fantasylandnews.com/2026/10/28/hunger-games-sunrise
@@ -329,7 +329,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:regal-focker-in-law-lie-detector-popcorn-bucket@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:🍿 Regal: Focker In-Law — Lie Detector Popcorn Bucket
@@ -353,7 +353,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:regal-hexed-hexed-collectible-popcorn-bucket-cauldron@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:🍿 Regal: Hexed — Hexed Collectible Popcorn Bucket (cauldron)
@@ -374,7 +374,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:regal-hexed-collectible-combo-character-tub@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:🍿 Regal: Hexed — Collectible Combo (character tub)
@@ -395,7 +395,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:amc-the-further-mis-adventures-of-cliff-booth-cliff-booth-popcorn-bucket@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:🍿 AMC: The Further Mis-Adventures of Cliff Booth — Cliff Boot
@@ -420,7 +420,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:amc-hexed-bucket-cauldron@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:🍿 AMC: Hexed — "Bucket" cauldron
@@ -441,7 +441,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:regal-elf-giant-popcorn-mug@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:🍿 Regal: Elf — Giant Popcorn Mug
@@ -449,7 +449,7 @@ DESCRIPTION:Giant white mug printed "World's Best Cup of Coffee" used as a
   popcorn container.\nComes with a large popcorn\; select theaters\, while
   supplies last\; tied to Regal holiday-classics (HS26) screenings of Elf 
  (Nov 27\, 29\; Dec 5\, 6\, 23)\nat select Regal theaters as of Dec 1 per 
- Haunted Attraction Network (updated Dec 10)\; Regal itself has not posted
+ Haunted Attraction Network (updated Dec 23)\; Regal itself has not posted
   a start date\nMovie opens 2026-11-27\nhttps://hauntedattractionnetwork.c
  om/christmas-popcorn-buckets/\nhttps://www.regmovies.com/promotions/holid
  ay-offers\nhttps://attractionsmagazine.com/regal-hs26-schedule-holiday-cl
@@ -465,13 +465,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:amc-avengers-doomsday-avengers-doomsday-collectible-bucket@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:🍿 AMC: Avengers: Doomsday — Doctor Doom Collectible
 DESCRIPTION:Waist-up Doom with arms crossed and glowing green eyes.\nPrice
  : $84.99 in theaters (AMC Disney Springs\, Dec 17)\; $84.95 online (AMC s
- hop\, 130 oz\, light-up\, limit 3\; sold out online as of Dec 23)\nIn the
+ hop\, 130 oz\, light-up\, limit 3\; sold out online as of Dec 25)\nIn the
  aters only\, while supplies last\; includes popcorn (gourmet excluded)\; 
  comicbasics says an LED version lights up\nin theaters from Thursday Dec 
  17 with previews\nMovie opens 2026-12-18\nhttps://hauntedattractionnetwor
@@ -490,13 +490,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:amc-avengers-doomsday-sentinel-head@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:🍿 AMC: Avengers: Doomsday — Sentinel Head
 DESCRIPTION:Purple Sentinel robot head with green eyes.\nPrice: $64.99 in 
  theaters (AMC Disney Springs) and online (AMC shop\, 270 oz\, LED\; sold 
- out online as of Dec 23)\nIncludes popcorn\; AMC exclusive\; sold out at 
+ out online as of Dec 25)\nIncludes popcorn\; AMC exclusive\; sold out at 
  many AMC theaters on Dec 17 (Fantasy Land News\, Dec 18)\nin theaters onl
  y from Thursday Dec 17 (Haunted Attraction Network\, updated Dec 13)\nMov
  ie opens 2026-12-18\nhttps://hauntedattractionnetwork.com/dune-avengers-d
@@ -514,13 +514,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:amc-avengers-doomsday-team-icon-collectible@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:🍿 AMC: Avengers: Doomsday — Team Icon Collectible
 DESCRIPTION:Glowing hexagon in three designs (Avengers "A"\, X-Men "X"\, F
  antastic Four).\nPrice: $34.99 in theaters\; $34.95 each online (AMC shop
- \, 130 oz\, LED\; all three sold out online as of Dec 23)\nIncludes popco
+ \, 130 oz\, LED\; all three sold out online as of Dec 25)\nIncludes popco
  rn\nin theaters only from Thursday Dec 17 (Haunted Attraction Network\, u
  pdated Dec 13)\nMovie opens 2026-12-18\nhttps://hauntedattractionnetwork.
  com/dune-avengers-doomsday-popcorn-buckets/\nhttps://attractionsmagazine.
@@ -538,13 +538,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:regal-avengers-doomsday-doom-s-throne-bucket@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:🍿 Regal: Avengers: Doomsday — Doom's Throne Popcorn Container
 DESCRIPTION:Doom seated on a throne atop a glowing green base.\nPrice: $82
  .95 online (Regal store\, 130 oz\, LED\, limit 3\; still listed for sale 
- Dec 23)\; in-theater price not posted\nSelect theaters with a large popco
+ Dec 25)\; in-theater price not posted\nSelect theaters with a large popco
  rn\, while supplies last\; Regal exclusive\; in stock online Dec 19\nsele
  ct theaters starting Dec 17\nMovie opens 2026-12-18\nhttps://www.comicbas
  ics.com/?p=200163\nhttps://hauntedattractionnetwork.com/dune-avengers-doo
@@ -560,13 +560,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:regal-avengers-doomsday-doctor-doom-statue@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:🍿 Regal: Avengers: Doomsday — Doctor Doom Statue
 DESCRIPTION:Waist-up Doom with arms crossed\; popcorn goes in through the 
  back.\nPrice: $87.95 online (Regal store\, 130 oz\, LED\, limit 3\; still
-  listed for sale Dec 23)\; in-theater price not posted\nComes with large 
+  listed for sale Dec 25)\; in-theater price not posted\nComes with large 
  popcorn\nselect theaters starting Thursday Dec 17 (Fantasy Land News\, De
  c 14)\nMovie opens 2026-12-18\nhttps://hauntedattractionnetwork.com/dune-
  avengers-doomsday-popcorn-buckets/\nhttps://www.regmovies.com/promotions/
@@ -583,7 +583,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:regal-avengers-doomsday-collectible-combo-and-premium-collectible-combo@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:🍿 Regal: Avengers: Doomsday — Collectible Combo and Premium C
@@ -607,13 +607,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:amc-dune-part-three-sandworm-popcorn-bucket@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:🍿 AMC: Dune: Part Three — Double sandworm bucket
 DESCRIPTION:Cream tub showing Fremen walking the dunes\, with two open-mou
  thed sandworms rising from the lid.\nPrice: $39.95 online (AMC shop\, 170
-  oz tin\; sold out online as of Dec 23)\; in-theater price not posted\nIn
+  oz tin\; sold out online as of Dec 25)\; in-theater price not posted\nIn
  cludes popcorn (gourmet extra)\nwith Thursday previews\nMovie opens 2026-
  12-18\nhttps://attractionsmagazine.com/dune-part-three-popcorn-bucketsk-c
  ollectibles/\nhttps://hollywoodlife.com/2026/10/29/dune-3-popcorn-bucket-
@@ -630,13 +630,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:amc-dune-part-three-sandworm-thumper-container@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:🍿 AMC: Dune: Part Three — Sandworm "thumper" container
 DESCRIPTION:Sandworm rising from the lid\, with a thumper on the side that
   "really thumps."\nPrice: $41.95 online (AMC shop\, 130 oz tin\; sold out
-  online as of Dec 23)\; in-theater price not posted\nin theaters only fro
+  online as of Dec 25)\; in-theater price not posted\nin theaters only fro
  m Dec 17 (Haunted Attraction Network\, updated Dec 13)\nMovie opens 2026-
  12-18\nhttps://www.fantasylandnews.com/2026/10/29/dune-part-three-popcorn
  -buckets-revealed-copper-sandworm-double-sandworm-and-thumper-cup/\nhttps
@@ -654,21 +654,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:regal-jumanji-open-world-board-game-popcorn-tin@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:🍿 Regal: Jumanji: Open World — Board Game Popcorn Tin
 DESCRIPTION:Tin styled like the Jumanji game box (explorer\, elephant\, rh
  ino and monkey on the lid) that opens into a playable game board with a g
- reen Jumanji gem in the center.\nPrice: $52.99 online (Regal store\; stil
- l marked coming soon Dec 23)\; in-theater price not posted\nComes with la
- rge popcorn\, animal game pieces and a Regal-exclusive orange game piece\
- ; select theaters\, while supplies last\nas early as Dec 18 at select the
- aters\, a week before the Dec 25 opening\nMovie opens 2026-12-25\nhttps:/
- /www.fantasylandnews.com/2026/11/30/jumanji-open-world-popcorn-buckets-re
- gal-amc-cinemark/\nhttps://hauntedattractionnetwork.com/jumanji-popcorn-b
- ucket/\nhttps://letsscream.com/jumanji-open-world-popcorn-bucket-tin-rega
- l-collectibles/
+ reen Jumanji gem in the center.\nPrice: $58.99 online (Regal store\, 280 
+ oz\, limit 3\; in stock Dec 25\; was listed at $52.99 before it went on s
+ ale online)\; in-theater price not posted\nComes with large popcorn\, ani
+ mal game pieces and a Regal-exclusive orange game piece\; select theaters
+ \, while supplies last\nas early as Dec 18 at select theaters\, a week be
+ fore the Dec 25 opening\nMovie opens 2026-12-25\nhttps://www.fantasylandn
+ ews.com/2026/11/30/jumanji-open-world-popcorn-buckets-regal-amc-cinemark/
+ \nhttps://hauntedattractionnetwork.com/jumanji-popcorn-bucket/\nhttps://l
+ etsscream.com/jumanji-open-world-popcorn-bucket-tin-regal-collectibles/
 URL:https://Gunnar404.github.io/popcorn-buckets/#regal-jumanji-open-world-
  board-game-popcorn-tin
 TRANSP:TRANSPARENT
@@ -680,19 +680,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:regal-jumanji-open-world-retro-tv-popcorn-bucket@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:🍿 Regal: Jumanji: Open World — Retro TV Popcorn Bucket
 DESCRIPTION:Black tube TV with the four heroes in 8-bit style on a light-u
  p screen and a Jumanji tape in the VCR slot\; popcorn goes in the back.\n
- Price: $49.95 online (Regal store\, light-up\; still marked coming soon D
- ec 23)\; in-theater price not posted\nRegal exclusive\; comes with large 
- popcorn\; select theaters\, while supplies last\nas early as Dec 18 at se
- lect theaters\nMovie opens 2026-12-25\nhttps://www.fantasylandnews.com/20
- 26/11/30/jumanji-open-world-popcorn-buckets-regal-amc-cinemark/\nhttps://
- hauntedattractionnetwork.com/jumanji-popcorn-bucket/\nhttps://letsscream.
- com/jumanji-open-world-popcorn-bucket-tin-regal-collectibles/
+ Price: $54.99 online (Regal store\, 145 oz\, light-up\, limit 3\; in stoc
+ k Dec 25\; was listed at $49.95 before it went on sale online)\; in-theat
+ er price not posted\nRegal exclusive\; comes with large popcorn\; select 
+ theaters\, while supplies last\nas early as Dec 18 at select theaters\nMo
+ vie opens 2026-12-25\nhttps://www.fantasylandnews.com/2026/11/30/jumanji-
+ open-world-popcorn-buckets-regal-amc-cinemark/\nhttps://hauntedattraction
+ network.com/jumanji-popcorn-bucket/\nhttps://letsscream.com/jumanji-open-
+ world-popcorn-bucket-tin-regal-collectibles/
 URL:https://Gunnar404.github.io/popcorn-buckets/#regal-jumanji-open-world-
  retro-tv-popcorn-bucket
 TRANSP:TRANSPARENT
@@ -704,7 +705,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:regal-jumanji-open-world-collectible-combo@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:🍿 Regal: Jumanji: Open World — Collectible Combo
@@ -726,7 +727,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:regal-the-angry-birds-movie-3-collectible-combo-red-tin-with-slingshot-cup-toppe@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:🍿 Regal: The Angry Birds Movie 3 — Collectible Combo (Red tin
@@ -750,7 +751,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:regal-the-angry-birds-movie-3-kids-collectible-combo-handled-bucket@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:🍿 Regal: The Angry Birds Movie 3 — Kids Collectible Combo (ha
@@ -774,14 +775,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:regal-werwulf-werwulf-popcorn-bucket-werewolf-paw@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:🍿 Regal: Werwulf — Werwulf popcorn bucket (werewolf paw)
 DESCRIPTION:Severed werewolf paw with shaggy black fur\, five splayed bloo
  died claws\; sits claws-down with popcorn in the wrist opening (Alamo lis
  ts 53 oz\, 9 x 14 in).\nPrice: $62.95 online (Regal store\, limit 3\; in 
- stock Dec 23\; was listed at $54.99 before it went on sale online)\; in-t
+ stock Dec 25\; was listed at $54.99 before it went on sale online)\; in-t
  heater price not posted\nComes with large popcorn\, select theaters\, whi
  le supplies last\nselect Regal theaters starting Dec 18\, a week before t
  he Dec 25 opening\nMovie opens 2026-12-25\nhttps://hauntedattractionnetwo
@@ -799,20 +800,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:amc-the-angry-birds-movie-3-tnt-crate-popcorn-bucket@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:🍿 AMC: The Angry Birds Movie 3 — TNT Crate popcorn bucket
 DESCRIPTION:Wooden-look crate stenciled "TNT" on the side\; AMC graphic sh
  ows it full of popcorn with a Red plush on top.\nMay no longer be offered
  \; check with your AMC before going. In theaters only\, while supplies la
- st\nUNCERTAIN: AMC's collectibles start Dec 23\, but the TNT crate is mis
- sing from the picture on AMC's movie page as of Dec 22 with no explanatio
- n (Haunted Attraction Network)\; Attractions Magazine (updated Dec 22) st
- ill lists it for Dec 23. Call your AMC first\nMovie opens 2026-12-23\nhtt
- ps://hauntedattractionnetwork.com/angry-birds-movie-3-popcorn-bucket/\nht
- tps://hauntedattractionnetwork.com/christmas-popcorn-buckets/\nhttps://at
- tractionsmagazine.com/angry-birds-movie-3-popcorn-buckets/
+ st\nUNCERTAIN: AMC's collectibles started Dec 23\, but the TNT crate is m
+ issing from the picture on AMC's movie page as of Dec 23 with no explanat
+ ion (Haunted Attraction Network\, updated Dec 23)\; Attractions Magazine 
+ (updated Dec 22) still lists it for Dec 23. Call your AMC first\nMovie op
+ ens 2026-12-23\nhttps://hauntedattractionnetwork.com/angry-birds-movie-3-
+ popcorn-bucket/\nhttps://hauntedattractionnetwork.com/christmas-popcorn-b
+ uckets/\nhttps://attractionsmagazine.com/angry-birds-movie-3-popcorn-buck
+ ets/
 URL:https://Gunnar404.github.io/popcorn-buckets/#amc-the-angry-birds-movie
  -3-tnt-crate-popcorn-bucket
 TRANSP:TRANSPARENT
@@ -824,7 +826,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:amc-jumanji-open-world-board-game-popcorn-collectible@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:🍿 AMC: Jumanji: Open World — Board Game Popcorn Collectible
@@ -832,8 +834,8 @@ DESCRIPTION:Tin styled like the Jumanji game box (explorer\, elephant\, rh
  ino and monkey on the lid) that opens into a playable game board with a g
  reen Jumanji gem in the center. AMC's version has magnetic game pieces.\n
  Price: $39.99 online (AMC shop\, 280 oz\, limit 3\; sold out online as of
-  Dec 23)\; in-theater price not posted\nAt AMC theaters while supplies la
- st\; also listed on the AMC Theatres Shop (sold out as of Dec 23)\nin the
+  Dec 25)\; in-theater price not posted\nAt AMC theaters while supplies la
+ st\; also listed on the AMC Theatres Shop (sold out as of Dec 25)\nin the
  aters starting Thursday Dec 24 (Haunted Attraction Network\, updated Dec 
  20\; Attractions Magazine Dec 13)\nMovie opens 2026-12-25\nhttps://haunte
  dattractionnetwork.com/jumanji-popcorn-bucket/\nhttps://www.fantasylandne
@@ -850,18 +852,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:amc-werwulf-claw-collectible@popcorn-buckets
-DTSTAMP:20261223T124127Z
+DTSTAMP:20261225T124117Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:🍿 AMC: Werwulf — Claw Collectible
 DESCRIPTION:Severed werewolf paw with shaggy black fur\, five splayed bloo
  died claws\; sits claws-down with popcorn in the wrist opening (Alamo lis
- ts 53 oz\, 9 x 14 in).\nIncludes popcorn (gourmet excluded)\, in theaters
-  only\, while supplies last\nin theaters starting Thursday Dec 24 (Christ
- mas Eve)\nMovie opens 2026-12-25\nhttps://hauntedattractionnetwork.com/we
- rwulf-popcorn-bucket/\nhttps://attractionsmagazine.com/werwulf-popcorn-bu
- cket-2026/\nhttps://www.comicbasics.com/werwulf-gets-a-bloody-claw-popcor
- n-bucket-ahead-of-its-christmas-release/
+ ts 53 oz\, 9 x 14 in).\nPrice: $59.99 online (AMC shop\, 50 oz\, limit 3\
+ ; in stock Dec 25)\; in-theater price not posted\nIncludes popcorn (gourm
+ et excluded) in theaters\, while supplies last\; also sold on the AMC The
+ atres Shop since Dec 24\nin theaters starting Thursday Dec 24 (Christmas 
+ Eve)\nMovie opens 2026-12-25\nhttps://hauntedattractionnetwork.com/werwul
+ f-popcorn-bucket/\nhttps://attractionsmagazine.com/werwulf-popcorn-bucket
+ -2026/\nhttps://www.comicbasics.com/werwulf-gets-a-bloody-claw-popcorn-bu
+ cket-ahead-of-its-christmas-release/
 URL:https://Gunnar404.github.io/popcorn-buckets/#amc-werwulf-claw-collecti
  ble
 TRANSP:TRANSPARENT
